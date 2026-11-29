@@ -101,23 +101,23 @@
     "tomato": {
       "center": 10.28,
       "bnei_brak": 7.9,
-      "north": 8.83,
-      "south": 8.7,
+      "north": 8.84,
+      "south": 8.69,
       "jerusalem": 8.21
     },
     "cucumber": {
       "center": 8.3,
       "bnei_brak": 6.17,
-      "north": 7.41,
-      "south": 7.11,
+      "north": 7.42,
+      "south": 7.12,
       "jerusalem": 6.93
     },
     "onion": {
       "center": 6.33,
-      "bnei_brak": 5.23,
+      "bnei_brak": 5.17,
       "north": 5.66,
       "south": 5.58,
-      "jerusalem": 5.67
+      "jerusalem": 5.65
     },
     "potato": {
       "center": 6.83,
@@ -127,11 +127,11 @@
       "jerusalem": 6.15
     },
     "carrot": {
-      "center": 5.91,
+      "center": 5.9,
       "bnei_brak": 4.53,
-      "north": 5.29,
+      "north": 5.28,
       "south": 5.05,
-      "jerusalem": 4.92
+      "jerusalem": 4.9
     },
     "apple": {
       "center": 14.36,
@@ -158,11 +158,11 @@
       "center": 34.96,
       "bnei_brak": 31.65,
       "north": 33.25,
-      "south": 32.42,
+      "south": 32.45,
       "jerusalem": 32.31
     },
     "hot_dogs": {
-      "center": 20.3,
+      "center": 20.29,
       "bnei_brak": 18.4,
       "north": 19.78,
       "south": 18.86,
@@ -179,7 +179,7 @@
       "center": 2.04,
       "bnei_brak": 1.99,
       "north": 1.99,
-      "south": 1.94,
+      "south": 1.95,
       "jerusalem": 1.94
     },
     "tahini": {
@@ -253,11 +253,11 @@
       "jerusalem": 4.61
     },
     "para_chocolate": {
-      "center": 9.84,
+      "center": 9.73,
       "bnei_brak": 8.86,
-      "north": 9.32,
-      "south": 9.12,
-      "jerusalem": 9.07
+      "north": 9.2,
+      "south": 9.16,
+      "jerusalem": 8.97
     },
     "cookies": {
       "center": 13.11,

@@ -3,9 +3,9 @@
     {
       "id": "tomato",
       "name": "עגבניה לקג",
-      "change_pct": 26.5,
+      "change_pct": 26.7,
       "base": 6.6,
-      "current": 9.65,
+      "current": 9.64,
       "basis": "index_series"
     },
     {
@@ -41,19 +41,19 @@
       "basis": "index_series"
     },
     {
+      "id": "cucumber",
+      "name": "מלפפון לקג",
+      "change_pct": 5.6,
+      "base": 6.06,
+      "current": 7.33,
+      "basis": "index_series"
+    },
+    {
       "id": "milk_tnuva_3",
       "name": "חלב תנובה 3% קרטון 1 ליטר",
       "change_pct": 5.5,
       "base": 6.94,
       "current": 7.31,
-      "basis": "index_series"
-    },
-    {
-      "id": "cucumber",
-      "name": "מלפפון לקג",
-      "change_pct": 5.4,
-      "base": 6.06,
-      "current": 7.33,
       "basis": "index_series"
     },
     {
@@ -364,6 +364,15 @@
       "expensive_price": 22.9
     },
     {
+      "id": "tomato",
+      "name": "עגבניה לקג",
+      "gap_pct": 52.6,
+      "cheapest_chain": "rami_levy",
+      "cheapest_price": 7.8,
+      "expensive_chain": "yayno_bitan_and_carrefour",
+      "expensive_price": 11.9
+    },
+    {
       "id": "chicken_breast",
       "name": "חזה עוף טרי לקג",
       "gap_pct": 51.6,
@@ -389,15 +398,6 @@
       "cheapest_price": 5.9,
       "expensive_chain": "yayno_bitan_and_carrefour",
       "expensive_price": 8.9
-    },
-    {
-      "id": "tomato",
-      "name": "עגבניה לקג",
-      "gap_pct": 50.6,
-      "cheapest_chain": "rami_levy",
-      "cheapest_price": 7.9,
-      "expensive_chain": "yayno_bitan_and_carrefour",
-      "expensive_price": 11.9
     },
     {
       "id": "apple",
