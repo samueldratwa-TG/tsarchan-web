@@ -3,23 +3,23 @@
     {
       "id": "tomato",
       "name": "עגבניה לקג",
-      "change_pct": 26.7,
+      "change_pct": 26.1,
       "base": 6.6,
-      "current": 9.64,
+      "current": 9.53,
       "basis": "index_series"
     },
     {
       "id": "carrot",
       "name": "גזר ארוז",
-      "change_pct": 25.2,
+      "change_pct": 25.4,
       "base": 3.89,
-      "current": 5.34,
+      "current": 5.35,
       "basis": "index_series"
     },
     {
       "id": "onion",
       "name": "בצל יבש לקג",
-      "change_pct": 24.3,
+      "change_pct": 23.0,
       "base": 4.4,
       "current": 5.74,
       "basis": "index_series"
@@ -33,19 +33,19 @@
       "basis": "index_series"
     },
     {
+      "id": "cucumber",
+      "name": "מלפפון לקג",
+      "change_pct": 6.4,
+      "base": 6.06,
+      "current": 7.33,
+      "basis": "index_series"
+    },
+    {
       "id": "sour_cream",
       "name": "שמנת חמוצה 15% 200 מל",
       "change_pct": 5.8,
       "base": 3.12,
       "current": 3.2,
-      "basis": "index_series"
-    },
-    {
-      "id": "cucumber",
-      "name": "מלפפון לקג",
-      "change_pct": 5.6,
-      "base": 6.06,
-      "current": 7.33,
       "basis": "index_series"
     },
     {
@@ -62,6 +62,14 @@
       "change_pct": 4.6,
       "base": 8.9,
       "current": 9.12,
+      "basis": "index_series"
+    },
+    {
+      "id": "yogurt",
+      "name": "יוגורט ביו 3% 200 גרם",
+      "change_pct": 4.3,
+      "base": 4.21,
+      "current": 4.39,
       "basis": "index_series"
     },
     {
@@ -94,14 +102,6 @@
       "change_pct": 3.9,
       "base": 17.01,
       "current": 20.01,
-      "basis": "index_series"
-    },
-    {
-      "id": "yogurt",
-      "name": "יוגורט ביו 3% 200 גרם",
-      "change_pct": 3.8,
-      "base": 4.21,
-      "current": 4.39,
       "basis": "index_series"
     },
     {
@@ -197,7 +197,7 @@
     {
       "id": "potato",
       "name": "תפוח אדמה לבן",
-      "change_pct": -3.9,
+      "change_pct": -4.0,
       "base": 6.42,
       "current": 6.51,
       "basis": "index_series"
@@ -205,9 +205,17 @@
     {
       "id": "coffee_turkish",
       "name": "קפה טורקי עלית 200 גרם",
-      "change_pct": -3.8,
+      "change_pct": -4.0,
       "base": 19.88,
       "current": 19.76,
+      "basis": "index_series"
+    },
+    {
+      "id": "apple",
+      "name": "תפוח עץ לקג",
+      "change_pct": -2.7,
+      "base": 12.59,
+      "current": 12.78,
       "basis": "index_series"
     },
     {
@@ -227,14 +235,6 @@
       "basis": "index_series"
     },
     {
-      "id": "apple",
-      "name": "תפוח עץ לקג",
-      "change_pct": -1.8,
-      "base": 12.59,
-      "current": 12.9,
-      "basis": "index_series"
-    },
-    {
       "id": "cottage_5",
       "name": "קוטג' תנובה 5% 250 גרם",
       "change_pct": -1.6,
@@ -245,7 +245,7 @@
     {
       "id": "chicken_breast",
       "name": "חזה עוף טרי לקג",
-      "change_pct": -0.8,
+      "change_pct": -1.1,
       "base": 43.03,
       "current": 43.15,
       "basis": "index_series"
@@ -364,15 +364,6 @@
       "expensive_price": 22.9
     },
     {
-      "id": "tomato",
-      "name": "עגבניה לקג",
-      "gap_pct": 52.6,
-      "cheapest_chain": "rami_levy",
-      "cheapest_price": 7.8,
-      "expensive_chain": "yayno_bitan_and_carrefour",
-      "expensive_price": 11.9
-    },
-    {
       "id": "chicken_breast",
       "name": "חזה עוף טרי לקג",
       "gap_pct": 51.6,
@@ -398,6 +389,15 @@
       "cheapest_price": 5.9,
       "expensive_chain": "yayno_bitan_and_carrefour",
       "expensive_price": 8.9
+    },
+    {
+      "id": "tomato",
+      "name": "עגבניה לקג",
+      "gap_pct": 50.6,
+      "cheapest_chain": "rami_levy",
+      "cheapest_price": 7.9,
+      "expensive_chain": "yayno_bitan_and_carrefour",
+      "expensive_price": 11.9
     },
     {
       "id": "apple",

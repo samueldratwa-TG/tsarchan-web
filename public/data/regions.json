@@ -32,7 +32,7 @@
       "center": 20.01,
       "bnei_brak": 18.9,
       "north": 19.52,
-      "south": 19.18,
+      "south": 19.19,
       "jerusalem": 19.52
     },
     "butter": {
@@ -68,7 +68,7 @@
       "bnei_brak": 4.15,
       "north": 4.47,
       "south": 4.35,
-      "jerusalem": 4.17
+      "jerusalem": 4.2
     },
     "bread": {
       "center": 8.2,
@@ -99,25 +99,25 @@
       "jerusalem": 6.33
     },
     "tomato": {
-      "center": 10.28,
+      "center": 10.23,
       "bnei_brak": 7.9,
-      "north": 8.84,
-      "south": 8.69,
-      "jerusalem": 8.21
+      "north": 8.79,
+      "south": 8.66,
+      "jerusalem": 8.33
     },
     "cucumber": {
-      "center": 8.3,
+      "center": 8.31,
       "bnei_brak": 6.17,
-      "north": 7.42,
-      "south": 7.12,
-      "jerusalem": 6.93
+      "north": 7.46,
+      "south": 7.14,
+      "jerusalem": 6.97
     },
     "onion": {
-      "center": 6.33,
-      "bnei_brak": 5.17,
+      "center": 6.28,
+      "bnei_brak": 5.23,
       "north": 5.66,
-      "south": 5.58,
-      "jerusalem": 5.65
+      "south": 5.54,
+      "jerusalem": 5.66
     },
     "potato": {
       "center": 6.83,
@@ -127,42 +127,42 @@
       "jerusalem": 6.15
     },
     "carrot": {
-      "center": 5.9,
+      "center": 5.91,
       "bnei_brak": 4.53,
-      "north": 5.28,
-      "south": 5.05,
-      "jerusalem": 4.9
+      "north": 5.3,
+      "south": 5.06,
+      "jerusalem": 4.92
     },
     "apple": {
-      "center": 14.36,
+      "center": 14.25,
       "bnei_brak": 11.9,
       "north": 13.13,
-      "south": 12.72,
+      "south": 12.62,
       "jerusalem": 12.27
     },
     "frozen_peas": {
-      "center": 21.02,
+      "center": 21.03,
       "bnei_brak": 18.9,
       "north": 20.09,
       "south": 19.62,
       "jerusalem": 19.59
     },
     "chicken_breast": {
-      "center": 41.72,
+      "center": 41.73,
       "bnei_brak": 41.4,
-      "north": 41.21,
+      "north": 41.02,
       "south": 39.95,
-      "jerusalem": 42.13
+      "jerusalem": 41.65
     },
     "schnitzel": {
       "center": 34.96,
       "bnei_brak": 31.65,
-      "north": 33.25,
-      "south": 32.45,
+      "north": 33.23,
+      "south": 32.49,
       "jerusalem": 32.31
     },
     "hot_dogs": {
-      "center": 20.29,
+      "center": 20.3,
       "bnei_brak": 18.4,
       "north": 19.78,
       "south": 18.86,
@@ -236,7 +236,7 @@
       "bnei_brak": 7.78,
       "north": 8.2,
       "south": 7.87,
-      "jerusalem": 7.74
+      "jerusalem": 7.75
     },
     "bamba": {
       "center": 5.68,
