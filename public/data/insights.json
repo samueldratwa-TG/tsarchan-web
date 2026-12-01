@@ -1,17 +1,9 @@
 {
   "biggest_increase": [
     {
-      "id": "tomato",
-      "name": "עגבניה לקג",
-      "change_pct": 26.1,
-      "base": 6.6,
-      "current": 9.53,
-      "basis": "index_series"
-    },
-    {
       "id": "carrot",
       "name": "גזר ארוז",
-      "change_pct": 25.4,
+      "change_pct": 26.0,
       "base": 3.89,
       "current": 5.35,
       "basis": "index_series"
@@ -19,9 +11,17 @@
     {
       "id": "onion",
       "name": "בצל יבש לקג",
-      "change_pct": 23.0,
+      "change_pct": 23.4,
       "base": 4.4,
       "current": 5.74,
+      "basis": "index_series"
+    },
+    {
+      "id": "tomato",
+      "name": "עגבניה לקג",
+      "change_pct": 22.0,
+      "base": 6.6,
+      "current": 9.4,
       "basis": "index_series"
     },
     {
@@ -30,14 +30,6 @@
       "change_pct": 7.9,
       "base": 7.72,
       "current": 8.08,
-      "basis": "index_series"
-    },
-    {
-      "id": "cucumber",
-      "name": "מלפפון לקג",
-      "change_pct": 6.4,
-      "base": 6.06,
-      "current": 7.33,
       "basis": "index_series"
     },
     {
@@ -54,6 +46,14 @@
       "change_pct": 5.5,
       "base": 6.94,
       "current": 7.31,
+      "basis": "index_series"
+    },
+    {
+      "id": "cucumber",
+      "name": "מלפפון לקג",
+      "change_pct": 4.6,
+      "base": 6.06,
+      "current": 7.19,
       "basis": "index_series"
     },
     {
@@ -187,6 +187,14 @@
       "basis": "index_series"
     },
     {
+      "id": "coffee_turkish",
+      "name": "קפה טורקי עלית 200 גרם",
+      "change_pct": -5.2,
+      "base": 19.88,
+      "current": 19.47,
+      "basis": "index_series"
+    },
+    {
       "id": "rice",
       "name": "אורז פרסי סוגת 1 קג",
       "change_pct": -4.5,
@@ -197,25 +205,17 @@
     {
       "id": "potato",
       "name": "תפוח אדמה לבן",
-      "change_pct": -4.0,
+      "change_pct": -4.4,
       "base": 6.42,
       "current": 6.51,
       "basis": "index_series"
     },
     {
-      "id": "coffee_turkish",
-      "name": "קפה טורקי עלית 200 גרם",
-      "change_pct": -4.0,
-      "base": 19.88,
-      "current": 19.76,
-      "basis": "index_series"
-    },
-    {
       "id": "apple",
       "name": "תפוח עץ לקג",
-      "change_pct": -2.7,
+      "change_pct": -3.2,
       "base": 12.59,
-      "current": 12.78,
+      "current": 12.65,
       "basis": "index_series"
     },
     {
@@ -243,14 +243,6 @@
       "basis": "index_series"
     },
     {
-      "id": "chicken_breast",
-      "name": "חזה עוף טרי לקג",
-      "change_pct": -1.1,
-      "base": 43.03,
-      "current": 43.15,
-      "basis": "index_series"
-    },
-    {
       "id": "water",
       "name": "מים נביעות 6x1.5 ליטר",
       "change_pct": -0.8,
@@ -264,6 +256,14 @@
       "change_pct": -0.7,
       "base": 10.13,
       "current": 10.16,
+      "basis": "index_series"
+    },
+    {
+      "id": "chicken_breast",
+      "name": "חזה עוף טרי לקג",
+      "change_pct": -0.7,
+      "base": 43.03,
+      "current": 43.15,
       "basis": "index_series"
     },
     {
@@ -385,7 +385,7 @@
       "id": "cucumber",
       "name": "מלפפון לקג",
       "gap_pct": 50.8,
-      "cheapest_chain": "hazi_hinam",
+      "cheapest_chain": "yohananof",
       "cheapest_price": 5.9,
       "expensive_chain": "yayno_bitan_and_carrefour",
       "expensive_price": 8.9
@@ -508,6 +508,15 @@
       "expensive_price": 6.1
     },
     {
+      "id": "coffee_turkish",
+      "name": "קפה טורקי עלית 200 גרם",
+      "gap_pct": 23.7,
+      "cheapest_chain": "hazi_hinam",
+      "cheapest_price": 16.9,
+      "expensive_chain": "shufersal",
+      "expensive_price": 20.9
+    },
+    {
       "id": "schnitzel",
       "name": "שניצל תירס טבעול 750 גרם",
       "gap_pct": 23.4,
@@ -551,15 +560,6 @@
       "cheapest_price": 35.9,
       "expensive_chain": "shufersal",
       "expensive_price": 39.9
-    },
-    {
-      "id": "coffee_turkish",
-      "name": "קפה טורקי עלית 200 גרם",
-      "gap_pct": 10.6,
-      "cheapest_chain": "rami_levy",
-      "cheapest_price": 18.9,
-      "expensive_chain": "shufersal",
-      "expensive_price": 20.9
     },
     {
       "id": "bread",
