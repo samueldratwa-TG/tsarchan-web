@@ -3,7 +3,7 @@
     {
       "id": "carrot",
       "name": "גזר ארוז",
-      "change_pct": 25.7,
+      "change_pct": 26.0,
       "base": 3.89,
       "current": 5.35,
       "basis": "index_series"
@@ -19,7 +19,7 @@
     {
       "id": "tomato",
       "name": "עגבניה לקג",
-      "change_pct": 21.7,
+      "change_pct": 23.5,
       "base": 6.6,
       "current": 9.28,
       "basis": "index_series"
@@ -205,7 +205,7 @@
     {
       "id": "potato",
       "name": "תפוח אדמה לבן",
-      "change_pct": -4.4,
+      "change_pct": -4.2,
       "base": 6.42,
       "current": 6.51,
       "basis": "index_series"
@@ -213,9 +213,9 @@
     {
       "id": "apple",
       "name": "תפוח עץ לקג",
-      "change_pct": -3.3,
+      "change_pct": -3.6,
       "base": 12.59,
-      "current": 12.65,
+      "current": 12.59,
       "basis": "index_series"
     },
     {
