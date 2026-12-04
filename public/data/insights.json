@@ -11,7 +11,7 @@
     {
       "id": "onion",
       "name": "בצל יבש לקג",
-      "change_pct": 23.9,
+      "change_pct": 25.5,
       "base": 4.4,
       "current": 5.74,
       "basis": "index_series"
@@ -19,9 +19,9 @@
     {
       "id": "tomato",
       "name": "עגבניה לקג",
-      "change_pct": 23.5,
+      "change_pct": 24.7,
       "base": 6.6,
-      "current": 9.28,
+      "current": 9.4,
       "basis": "index_series"
     },
     {
@@ -183,7 +183,7 @@
       "name": "טחינה גולמית 500 גרם",
       "change_pct": -5.6,
       "base": 16.74,
-      "current": 15.96,
+      "current": 15.89,
       "basis": "index_series"
     },
     {
@@ -213,9 +213,9 @@
     {
       "id": "apple",
       "name": "תפוח עץ לקג",
-      "change_pct": -3.6,
+      "change_pct": -2.7,
       "base": 12.59,
-      "current": 12.59,
+      "current": 12.77,
       "basis": "index_series"
     },
     {
@@ -243,6 +243,14 @@
       "basis": "index_series"
     },
     {
+      "id": "chicken_breast",
+      "name": "חזה עוף טרי לקג",
+      "change_pct": -0.8,
+      "base": 43.03,
+      "current": 43.15,
+      "basis": "index_series"
+    },
+    {
       "id": "water",
       "name": "מים נביעות 6x1.5 ליטר",
       "change_pct": -0.8,
@@ -256,14 +264,6 @@
       "change_pct": -0.7,
       "base": 10.13,
       "current": 10.16,
-      "basis": "index_series"
-    },
-    {
-      "id": "chicken_breast",
-      "name": "חזה עוף טרי לקג",
-      "change_pct": -0.7,
-      "base": 43.03,
-      "current": 43.15,
       "basis": "index_series"
     },
     {
