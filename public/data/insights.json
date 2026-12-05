@@ -19,7 +19,7 @@
     {
       "id": "tomato",
       "name": "עגבניה לקג",
-      "change_pct": 24.7,
+      "change_pct": 24.2,
       "base": 6.6,
       "current": 9.4,
       "basis": "index_series"
@@ -83,9 +83,9 @@
     {
       "id": "cucumber",
       "name": "מלפפון לקג",
-      "change_pct": 4.1,
+      "change_pct": 4.0,
       "base": 6.06,
-      "current": 7.11,
+      "current": 7.19,
       "basis": "index_series"
     },
     {
@@ -183,7 +183,7 @@
       "name": "טחינה גולמית 500 גרם",
       "change_pct": -5.6,
       "base": 16.74,
-      "current": 15.89,
+      "current": 15.81,
       "basis": "index_series"
     },
     {
@@ -245,7 +245,7 @@
     {
       "id": "chicken_breast",
       "name": "חזה עוף טרי לקג",
-      "change_pct": -0.8,
+      "change_pct": -0.9,
       "base": 43.03,
       "current": 43.15,
       "basis": "index_series"
