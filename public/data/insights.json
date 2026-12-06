@@ -51,7 +51,7 @@
     {
       "id": "para_chocolate",
       "name": "שוקולד פרה חלב 100 גרם",
-      "change_pct": 4.6,
+      "change_pct": 4.9,
       "base": 8.9,
       "current": 9.12,
       "basis": "index_series"
@@ -67,7 +67,7 @@
     {
       "id": "couscous",
       "name": "קוסקוס אסם 500 גרם",
-      "change_pct": 4.2,
+      "change_pct": 4.3,
       "base": 7.38,
       "current": 7.11,
       "basis": "index_series"
@@ -85,7 +85,7 @@
       "name": "מלפפון לקג",
       "change_pct": 4.0,
       "base": 6.06,
-      "current": 7.19,
+      "current": 7.11,
       "basis": "index_series"
     },
     {
@@ -197,7 +197,7 @@
     {
       "id": "rice",
       "name": "אורז פרסי סוגת 1 קג",
-      "change_pct": -4.5,
+      "change_pct": -4.2,
       "base": 12.56,
       "current": 11.75,
       "basis": "index_series"
@@ -215,7 +215,7 @@
       "name": "תפוח עץ לקג",
       "change_pct": -2.7,
       "base": 12.59,
-      "current": 12.77,
+      "current": 12.76,
       "basis": "index_series"
     },
     {

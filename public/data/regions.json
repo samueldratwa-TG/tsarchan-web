@@ -78,11 +78,11 @@
       "jerusalem": 8.16
     },
     "rice": {
-      "center": 12.13,
+      "center": 12.14,
       "bnei_brak": 11.92,
-      "north": 11.96,
+      "north": 11.97,
       "south": 11.73,
-      "jerusalem": 11.85
+      "jerusalem": 11.87
     },
     "spaghetti": {
       "center": 6.96,
@@ -101,7 +101,7 @@
     "tomato": {
       "center": 10.12,
       "bnei_brak": 7.9,
-      "north": 8.67,
+      "north": 8.66,
       "south": 8.6,
       "jerusalem": 8.24
     },
@@ -131,7 +131,7 @@
       "bnei_brak": 4.4,
       "north": 5.29,
       "south": 5.06,
-      "jerusalem": 4.94
+      "jerusalem": 4.93
     },
     "apple": {
       "center": 14.16,
@@ -143,15 +143,15 @@
     "frozen_peas": {
       "center": 21.02,
       "bnei_brak": 18.9,
-      "north": 20.09,
+      "north": 20.1,
       "south": 19.62,
       "jerusalem": 19.59
     },
     "chicken_breast": {
-      "center": 41.75,
+      "center": 41.77,
       "bnei_brak": 41.4,
-      "north": 41.34,
-      "south": 39.84,
+      "north": 41.37,
+      "south": 39.77,
       "jerusalem": 41.72
     },
     "schnitzel": {
@@ -232,7 +232,7 @@
       "jerusalem": 19.67
     },
     "tea": {
-      "center": 8.57,
+      "center": 8.58,
       "bnei_brak": 7.78,
       "north": 8.2,
       "south": 7.87,
@@ -253,7 +253,7 @@
       "jerusalem": 4.61
     },
     "para_chocolate": {
-      "center": 9.73,
+      "center": 9.74,
       "bnei_brak": 8.86,
       "north": 9.22,
       "south": 9.16,
