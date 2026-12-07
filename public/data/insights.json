@@ -3,25 +3,25 @@
     {
       "id": "carrot",
       "name": "גזר ארוז",
-      "change_pct": 26.0,
+      "change_pct": 25.2,
       "base": 3.89,
-      "current": 5.35,
-      "basis": "index_series"
-    },
-    {
-      "id": "onion",
-      "name": "בצל יבש לקג",
-      "change_pct": 25.5,
-      "base": 4.4,
-      "current": 5.74,
+      "current": 5.28,
       "basis": "index_series"
     },
     {
       "id": "tomato",
       "name": "עגבניה לקג",
-      "change_pct": 24.2,
+      "change_pct": 24.5,
       "base": 6.6,
-      "current": 9.4,
+      "current": 9.53,
+      "basis": "index_series"
+    },
+    {
+      "id": "onion",
+      "name": "בצל יבש לקג",
+      "change_pct": 24.1,
+      "base": 4.4,
+      "current": 5.74,
       "basis": "index_series"
     },
     {
@@ -38,6 +38,14 @@
       "change_pct": 5.8,
       "base": 3.12,
       "current": 3.2,
+      "basis": "index_series"
+    },
+    {
+      "id": "cucumber",
+      "name": "מלפפון לקג",
+      "change_pct": 5.8,
+      "base": 6.06,
+      "current": 7.19,
       "basis": "index_series"
     },
     {
@@ -81,14 +89,6 @@
       "basis": "index_series"
     },
     {
-      "id": "cucumber",
-      "name": "מלפפון לקג",
-      "change_pct": 4.0,
-      "base": 6.06,
-      "current": 7.11,
-      "basis": "index_series"
-    },
-    {
       "id": "bamba",
       "name": "במבה 80 גרם",
       "change_pct": 4.0,
@@ -129,19 +129,19 @@
       "basis": "index_series"
     },
     {
-      "id": "emek_28",
-      "name": "גבינה עמק 28% 200 גר פרוס",
-      "change_pct": 1.4,
-      "base": 19.37,
-      "current": 19.33,
-      "basis": "index_series"
-    },
-    {
       "id": "hot_dogs",
       "name": "נקניקיות 500 גרם",
       "change_pct": 1.3,
       "base": 16.13,
       "current": 18.1,
+      "basis": "index_series"
+    },
+    {
+      "id": "emek_28",
+      "name": "גבינה עמק 28% 200 גר פרוס",
+      "change_pct": 1.2,
+      "base": 19.37,
+      "current": 19.33,
       "basis": "index_series"
     },
     {
@@ -173,7 +173,7 @@
     {
       "id": "cookies",
       "name": "פתי בר אסם 500 גרם",
-      "change_pct": -6.9,
+      "change_pct": -7.0,
       "base": 10.07,
       "current": 11.65,
       "basis": "index_series"
@@ -195,14 +195,6 @@
       "basis": "index_series"
     },
     {
-      "id": "rice",
-      "name": "אורז פרסי סוגת 1 קג",
-      "change_pct": -4.2,
-      "base": 12.56,
-      "current": 11.75,
-      "basis": "index_series"
-    },
-    {
       "id": "potato",
       "name": "תפוח אדמה לבן",
       "change_pct": -4.2,
@@ -211,11 +203,19 @@
       "basis": "index_series"
     },
     {
+      "id": "rice",
+      "name": "אורז פרסי סוגת 1 קג",
+      "change_pct": -4.1,
+      "base": 12.56,
+      "current": 11.75,
+      "basis": "index_series"
+    },
+    {
       "id": "apple",
       "name": "תפוח עץ לקג",
-      "change_pct": -2.7,
+      "change_pct": -3.6,
       "base": 12.59,
-      "current": 12.76,
+      "current": 12.65,
       "basis": "index_series"
     },
     {
@@ -245,7 +245,7 @@
     {
       "id": "chicken_breast",
       "name": "חזה עוף טרי לקג",
-      "change_pct": -0.9,
+      "change_pct": -1.5,
       "base": 43.03,
       "current": 43.15,
       "basis": "index_series"
@@ -322,7 +322,7 @@
       "id": "carrot",
       "name": "גזר ארוז",
       "gap_pct": 76.9,
-      "cheapest_chain": "yohananof",
+      "cheapest_chain": "rami_levy",
       "cheapest_price": 3.9,
       "expensive_chain": "victory",
       "expensive_price": 6.9
