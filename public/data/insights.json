@@ -1,9 +1,17 @@
 {
   "biggest_increase": [
     {
+      "id": "onion",
+      "name": "בצל יבש לקג",
+      "change_pct": 28.0,
+      "base": 4.4,
+      "current": 5.86,
+      "basis": "index_series"
+    },
+    {
       "id": "carrot",
       "name": "גזר ארוז",
-      "change_pct": 25.2,
+      "change_pct": 25.7,
       "base": 3.89,
       "current": 5.28,
       "basis": "index_series"
@@ -11,17 +19,17 @@
     {
       "id": "tomato",
       "name": "עגבניה לקג",
-      "change_pct": 24.5,
+      "change_pct": 22.9,
       "base": 6.6,
       "current": 9.53,
       "basis": "index_series"
     },
     {
-      "id": "onion",
-      "name": "בצל יבש לקג",
-      "change_pct": 24.1,
-      "base": 4.4,
-      "current": 5.74,
+      "id": "cucumber",
+      "name": "מלפפון לקג",
+      "change_pct": 11.9,
+      "base": 6.06,
+      "current": 7.61,
       "basis": "index_series"
     },
     {
@@ -38,14 +46,6 @@
       "change_pct": 5.8,
       "base": 3.12,
       "current": 3.2,
-      "basis": "index_series"
-    },
-    {
-      "id": "cucumber",
-      "name": "מלפפון לקג",
-      "change_pct": 5.8,
-      "base": 6.06,
-      "current": 7.19,
       "basis": "index_series"
     },
     {
@@ -139,7 +139,7 @@
     {
       "id": "emek_28",
       "name": "גבינה עמק 28% 200 גר פרוס",
-      "change_pct": 1.2,
+      "change_pct": 1.0,
       "base": 19.37,
       "current": 19.33,
       "basis": "index_series"
@@ -173,7 +173,7 @@
     {
       "id": "cookies",
       "name": "פתי בר אסם 500 גרם",
-      "change_pct": -7.0,
+      "change_pct": -7.2,
       "base": 10.07,
       "current": 11.65,
       "basis": "index_series"
@@ -183,7 +183,7 @@
       "name": "טחינה גולמית 500 גרם",
       "change_pct": -5.6,
       "base": 16.74,
-      "current": 15.81,
+      "current": 15.89,
       "basis": "index_series"
     },
     {
@@ -199,7 +199,7 @@
       "name": "תפוח אדמה לבן",
       "change_pct": -4.2,
       "base": 6.42,
-      "current": 6.51,
+      "current": 6.46,
       "basis": "index_series"
     },
     {
@@ -213,15 +213,15 @@
     {
       "id": "apple",
       "name": "תפוח עץ לקג",
-      "change_pct": -3.6,
+      "change_pct": -3.7,
       "base": 12.59,
-      "current": 12.65,
+      "current": 12.64,
       "basis": "index_series"
     },
     {
       "id": "sugar",
       "name": "סוכר 1 קג",
-      "change_pct": -2.6,
+      "change_pct": -3.0,
       "base": 5.08,
       "current": 5.34,
       "basis": "index_series"
@@ -243,14 +243,6 @@
       "basis": "index_series"
     },
     {
-      "id": "chicken_breast",
-      "name": "חזה עוף טרי לקג",
-      "change_pct": -1.5,
-      "base": 43.03,
-      "current": 43.15,
-      "basis": "index_series"
-    },
-    {
       "id": "water",
       "name": "מים נביעות 6x1.5 ליטר",
       "change_pct": -0.8,
@@ -264,6 +256,14 @@
       "change_pct": -0.7,
       "base": 10.13,
       "current": 10.16,
+      "basis": "index_series"
+    },
+    {
+      "id": "chicken_breast",
+      "name": "חזה עוף טרי לקג",
+      "change_pct": -0.7,
+      "base": 43.03,
+      "current": 43.27,
       "basis": "index_series"
     },
     {
@@ -308,15 +308,6 @@
       "cheapest_price": 4.9,
       "expensive_chain": "shufersal",
       "expensive_price": 8.9
-    },
-    {
-      "id": "onion",
-      "name": "בצל יבש לקג",
-      "gap_pct": 76.9,
-      "cheapest_chain": "hazi_hinam",
-      "cheapest_price": 3.9,
-      "expensive_chain": "yayno_bitan_and_carrefour",
-      "expensive_price": 6.9
     },
     {
       "id": "carrot",
@@ -382,15 +373,6 @@
       "expensive_price": 5.9
     },
     {
-      "id": "cucumber",
-      "name": "מלפפון לקג",
-      "gap_pct": 50.8,
-      "cheapest_chain": "yohananof",
-      "cheapest_price": 5.9,
-      "expensive_chain": "yayno_bitan_and_carrefour",
-      "expensive_price": 8.9
-    },
-    {
       "id": "tomato",
       "name": "עגבניה לקג",
       "gap_pct": 50.6,
@@ -427,6 +409,15 @@
       "expensive_price": 5.5
     },
     {
+      "id": "onion",
+      "name": "בצל יבש לקג",
+      "gap_pct": 40.8,
+      "cheapest_chain": "hazi_hinam",
+      "cheapest_price": 4.9,
+      "expensive_chain": "yayno_bitan_and_carrefour",
+      "expensive_price": 6.9
+    },
+    {
       "id": "sour_cream",
       "name": "שמנת חמוצה 15% 200 מל",
       "gap_pct": 40.7,
@@ -461,6 +452,15 @@
       "cheapest_price": 6.9,
       "expensive_chain": "shufersal",
       "expensive_price": 9.2
+    },
+    {
+      "id": "cucumber",
+      "name": "מלפפון לקג",
+      "gap_pct": 29.0,
+      "cheapest_chain": "rami_levy",
+      "cheapest_price": 6.9,
+      "expensive_chain": "yayno_bitan_and_carrefour",
+      "expensive_price": 8.9
     },
     {
       "id": "yogurt",
