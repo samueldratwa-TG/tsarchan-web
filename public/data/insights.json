@@ -3,7 +3,7 @@
     {
       "id": "onion",
       "name": "בצל יבש לקג",
-      "change_pct": 29.3,
+      "change_pct": 29.8,
       "base": 4.4,
       "current": 5.99,
       "basis": "index_series"
@@ -19,7 +19,7 @@
     {
       "id": "tomato",
       "name": "עגבניה לקג",
-      "change_pct": 22.4,
+      "change_pct": 23.3,
       "base": 6.6,
       "current": 9.53,
       "basis": "index_series"
@@ -27,7 +27,7 @@
     {
       "id": "cucumber",
       "name": "מלפפון לקג",
-      "change_pct": 12.7,
+      "change_pct": 13.9,
       "base": 6.06,
       "current": 7.76,
       "basis": "index_series"
@@ -183,7 +183,7 @@
       "name": "טחינה גולמית 500 גרם",
       "change_pct": -5.6,
       "base": 16.74,
-      "current": 15.96,
+      "current": 15.89,
       "basis": "index_series"
     },
     {
@@ -245,9 +245,9 @@
     {
       "id": "chicken_breast",
       "name": "חזה עוף טרי לקג",
-      "change_pct": -0.8,
+      "change_pct": -0.9,
       "base": 43.03,
-      "current": 43.15,
+      "current": 43.27,
       "basis": "index_series"
     },
     {
@@ -256,14 +256,6 @@
       "change_pct": -0.8,
       "base": 16.76,
       "current": 16.77,
-      "basis": "index_series"
-    },
-    {
-      "id": "butter",
-      "name": "חמאה תנובה 200 גרם",
-      "change_pct": -0.7,
-      "base": 10.13,
-      "current": 10.16,
       "basis": "index_series"
     },
     {
@@ -280,6 +272,14 @@
       "change_pct": -0.7,
       "base": 36.96,
       "current": 36.9,
+      "basis": "index_series"
+    },
+    {
+      "id": "butter",
+      "name": "חמאה תנובה 200 גרם",
+      "change_pct": -0.6,
+      "base": 10.13,
+      "current": 10.16,
       "basis": "index_series"
     },
     {
