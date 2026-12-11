@@ -3,7 +3,7 @@
     {
       "id": "onion",
       "name": "בצל יבש לקג",
-      "change_pct": 29.8,
+      "change_pct": 31.4,
       "base": 4.4,
       "current": 5.99,
       "basis": "index_series"
@@ -19,17 +19,17 @@
     {
       "id": "tomato",
       "name": "עגבניה לקג",
-      "change_pct": 23.3,
+      "change_pct": 25.2,
       "base": 6.6,
-      "current": 9.53,
+      "current": 9.65,
       "basis": "index_series"
     },
     {
       "id": "cucumber",
       "name": "מלפפון לקג",
-      "change_pct": 13.9,
+      "change_pct": 21.1,
       "base": 6.06,
-      "current": 7.76,
+      "current": 8.19,
       "basis": "index_series"
     },
     {
@@ -173,9 +173,9 @@
     {
       "id": "cookies",
       "name": "פתי בר אסם 500 גרם",
-      "change_pct": -7.3,
+      "change_pct": -7.5,
       "base": 10.07,
-      "current": 11.65,
+      "current": 11.53,
       "basis": "index_series"
     },
     {
@@ -183,7 +183,7 @@
       "name": "טחינה גולמית 500 גרם",
       "change_pct": -5.6,
       "base": 16.74,
-      "current": 15.89,
+      "current": 15.81,
       "basis": "index_series"
     },
     {
@@ -211,19 +211,19 @@
       "basis": "index_series"
     },
     {
-      "id": "apple",
-      "name": "תפוח עץ לקג",
-      "change_pct": -3.7,
-      "base": 12.59,
-      "current": 12.64,
-      "basis": "index_series"
-    },
-    {
       "id": "sugar",
       "name": "סוכר 1 קג",
       "change_pct": -3.0,
       "base": 5.08,
       "current": 5.34,
+      "basis": "index_series"
+    },
+    {
+      "id": "apple",
+      "name": "תפוח עץ לקג",
+      "change_pct": -2.8,
+      "base": 12.59,
+      "current": 12.78,
       "basis": "index_series"
     },
     {
@@ -245,9 +245,9 @@
     {
       "id": "chicken_breast",
       "name": "חזה עוף טרי לקג",
-      "change_pct": -0.9,
+      "change_pct": -1.2,
       "base": 43.03,
-      "current": 43.27,
+      "current": 43.15,
       "basis": "index_series"
     },
     {
@@ -378,7 +378,7 @@
       "gap_pct": 50.6,
       "cheapest_chain": "rami_levy",
       "cheapest_price": 7.9,
-      "expensive_chain": "yayno_bitan_and_carrefour",
+      "expensive_chain": "tiv_taam",
       "expensive_price": 11.9
     },
     {
@@ -396,7 +396,7 @@
       "gap_pct": 43.5,
       "cheapest_chain": "rami_levy",
       "cheapest_price": 6.9,
-      "expensive_chain": "yayno_bitan_and_carrefour",
+      "expensive_chain": "hazi_hinam",
       "expensive_price": 9.9
     },
     {
