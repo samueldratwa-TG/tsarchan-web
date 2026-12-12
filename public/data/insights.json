@@ -3,9 +3,17 @@
     {
       "id": "onion",
       "name": "בצל יבש לקג",
-      "change_pct": 31.4,
+      "change_pct": 31.6,
       "base": 4.4,
       "current": 5.99,
+      "basis": "index_series"
+    },
+    {
+      "id": "tomato",
+      "name": "עגבניה לקג",
+      "change_pct": 26.5,
+      "base": 6.6,
+      "current": 9.65,
       "basis": "index_series"
     },
     {
@@ -17,19 +25,11 @@
       "basis": "index_series"
     },
     {
-      "id": "tomato",
-      "name": "עגבניה לקג",
-      "change_pct": 25.2,
-      "base": 6.6,
-      "current": 9.65,
-      "basis": "index_series"
-    },
-    {
       "id": "cucumber",
       "name": "מלפפון לקג",
-      "change_pct": 21.1,
+      "change_pct": 24.1,
       "base": 6.06,
-      "current": 8.19,
+      "current": 8.47,
       "basis": "index_series"
     },
     {
@@ -183,7 +183,7 @@
       "name": "טחינה גולמית 500 גרם",
       "change_pct": -5.6,
       "base": 16.74,
-      "current": 15.81,
+      "current": 15.89,
       "basis": "index_series"
     },
     {
@@ -235,19 +235,19 @@
       "basis": "index_series"
     },
     {
+      "id": "chicken_breast",
+      "name": "חזה עוף טרי לקג",
+      "change_pct": -1.8,
+      "base": 43.03,
+      "current": 43.15,
+      "basis": "index_series"
+    },
+    {
       "id": "cottage_5",
       "name": "קוטג' תנובה 5% 250 גרם",
       "change_pct": -1.6,
       "base": 6.14,
       "current": 6.09,
-      "basis": "index_series"
-    },
-    {
-      "id": "chicken_breast",
-      "name": "חזה עוף טרי לקג",
-      "change_pct": -1.2,
-      "base": 43.03,
-      "current": 43.15,
       "basis": "index_series"
     },
     {
@@ -277,7 +277,7 @@
     {
       "id": "butter",
       "name": "חמאה תנובה 200 גרם",
-      "change_pct": -0.6,
+      "change_pct": -0.5,
       "base": 10.13,
       "current": 10.16,
       "basis": "index_series"

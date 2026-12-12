@@ -38,7 +38,7 @@
     "butter": {
       "center": 10.48,
       "bnei_brak": 9.79,
-      "north": 10.09,
+      "north": 10.1,
       "south": 9.88,
       "jerusalem": 9.74
     },
@@ -99,28 +99,28 @@
       "jerusalem": 6.33
     },
     "tomato": {
-      "center": 10.13,
+      "center": 10.44,
       "bnei_brak": 7.9,
-      "north": 8.74,
-      "south": 8.64,
-      "jerusalem": 8.27
+      "north": 9.11,
+      "south": 8.89,
+      "jerusalem": 8.36
     },
     "cucumber": {
-      "center": 8.95,
+      "center": 9.12,
       "bnei_brak": 7.63,
-      "north": 7.78,
-      "south": 7.57,
-      "jerusalem": 7.3
+      "north": 8.15,
+      "south": 7.96,
+      "jerusalem": 7.53
     },
     "onion": {
       "center": 6.44,
       "bnei_brak": 5.86,
-      "north": 5.74,
-      "south": 5.69,
+      "north": 5.75,
+      "south": 5.7,
       "jerusalem": 5.82
     },
     "potato": {
-      "center": 6.82,
+      "center": 6.83,
       "bnei_brak": 5.68,
       "north": 6.32,
       "south": 5.98,
@@ -131,7 +131,7 @@
       "bnei_brak": 4.4,
       "north": 5.25,
       "south": 5.04,
-      "jerusalem": 4.92
+      "jerusalem": 4.93
     },
     "apple": {
       "center": 14.15,
@@ -148,10 +148,10 @@
       "jerusalem": 19.59
     },
     "chicken_breast": {
-      "center": 41.81,
+      "center": 41.78,
       "bnei_brak": 41.4,
-      "north": 41.33,
-      "south": 39.99,
+      "north": 41.12,
+      "south": 39.54,
       "jerusalem": 41.11
     },
     "schnitzel": {
@@ -173,7 +173,7 @@
       "bnei_brak": 4.9,
       "north": 5.33,
       "south": 5.14,
-      "jerusalem": 5.14
+      "jerusalem": 5.12
     },
     "salt": {
       "center": 2.04,
@@ -197,7 +197,7 @@
       "jerusalem": 11.28
     },
     "chocolate_spread": {
-      "center": 29.31,
+      "center": 29.32,
       "bnei_brak": 27.69,
       "north": 28.68,
       "south": 28.09,
@@ -269,9 +269,9 @@
   },
   "basket_index": {
     "center": 100.0,
-    "bnei_brak": 91.7,
-    "north": 96.1,
-    "south": 93.8,
+    "bnei_brak": 91.6,
+    "north": 96.2,
+    "south": 93.7,
     "jerusalem": 93.1
   },
   "common_product_count": 37,
