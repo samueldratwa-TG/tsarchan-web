@@ -17,8 +17,8 @@
     "cottage_5": {
       "center": 6.24,
       "bnei_brak": 6.05,
-      "north": 6.13,
-      "south": 6.0,
+      "north": 6.12,
+      "south": 5.99,
       "jerusalem": 6.06
     },
     "gevina_levana_5": {
@@ -29,32 +29,32 @@
       "jerusalem": 5.84
     },
     "emek_28": {
-      "center": 19.91,
+      "center": 19.9,
       "bnei_brak": 18.9,
       "north": 19.46,
-      "south": 19.13,
+      "south": 19.12,
       "jerusalem": 19.31
     },
     "butter": {
-      "center": 10.49,
-      "bnei_brak": 9.79,
-      "north": 10.1,
+      "center": 10.48,
+      "bnei_brak": 9.73,
+      "north": 10.09,
       "south": 9.88,
       "jerusalem": 9.76
     },
     "sweet_cream": {
       "center": 8.55,
-      "bnei_brak": 7.82,
-      "north": 8.14,
+      "bnei_brak": 7.78,
+      "north": 8.13,
       "south": 7.92,
       "jerusalem": 7.83
     },
     "sour_cream": {
       "center": 3.5,
-      "bnei_brak": 3.12,
+      "bnei_brak": 3.07,
       "north": 3.29,
       "south": 3.18,
-      "jerusalem": 3.11
+      "jerusalem": 3.1
     },
     "eggs_12": {
       "center": 14.54,
@@ -65,214 +65,214 @@
     },
     "yogurt": {
       "center": 4.69,
-      "bnei_brak": 4.15,
-      "north": 4.47,
+      "bnei_brak": 4.12,
+      "north": 4.46,
       "south": 4.35,
-      "jerusalem": 4.22
+      "jerusalem": 4.21
     },
     "bread": {
-      "center": 8.2,
-      "bnei_brak": 8.19,
-      "north": 7.95,
+      "center": 8.19,
+      "bnei_brak": 8.06,
+      "north": 7.94,
       "south": 8.06,
-      "jerusalem": 8.16
+      "jerusalem": 8.13
     },
     "rice": {
-      "center": 12.14,
+      "center": 12.13,
       "bnei_brak": 11.92,
-      "north": 11.94,
+      "north": 11.91,
       "south": 11.67,
       "jerusalem": 11.77
     },
     "spaghetti": {
-      "center": 6.96,
-      "bnei_brak": 5.52,
-      "north": 6.42,
-      "south": 6.15,
-      "jerusalem": 5.84
+      "center": 6.95,
+      "bnei_brak": 5.43,
+      "north": 6.4,
+      "south": 6.14,
+      "jerusalem": 5.82
     },
     "couscous": {
-      "center": 8.18,
-      "bnei_brak": 5.7,
-      "north": 7.38,
-      "south": 7.08,
-      "jerusalem": 6.33
+      "center": 8.16,
+      "bnei_brak": 5.57,
+      "north": 7.35,
+      "south": 7.06,
+      "jerusalem": 6.31
     },
     "tomato": {
-      "center": 10.59,
-      "bnei_brak": 8.81,
-      "north": 9.38,
-      "south": 9.14,
-      "jerusalem": 8.73
+      "center": 10.58,
+      "bnei_brak": 9.54,
+      "north": 9.43,
+      "south": 9.1,
+      "jerusalem": 9.02
     },
     "cucumber": {
-      "center": 9.92,
-      "bnei_brak": 8.63,
-      "north": 9.04,
-      "south": 8.86,
-      "jerusalem": 8.5
+      "center": 10.48,
+      "bnei_brak": 9.35,
+      "north": 9.36,
+      "south": 9.23,
+      "jerusalem": 9.12
     },
     "onion": {
-      "center": 6.45,
-      "bnei_brak": 5.81,
-      "north": 5.86,
+      "center": 6.47,
+      "bnei_brak": 5.86,
+      "north": 5.88,
       "south": 5.74,
-      "jerusalem": 5.85
+      "jerusalem": 5.9
     },
     "potato": {
-      "center": 6.84,
+      "center": 6.83,
       "bnei_brak": 5.68,
-      "north": 6.32,
-      "south": 5.98,
-      "jerusalem": 6.09
+      "north": 6.29,
+      "south": 5.97,
+      "jerusalem": 6.06
     },
     "carrot": {
-      "center": 5.92,
-      "bnei_brak": 4.4,
-      "north": 5.26,
-      "south": 5.04,
-      "jerusalem": 4.95
+      "center": 5.93,
+      "bnei_brak": 4.53,
+      "north": 5.28,
+      "south": 5.05,
+      "jerusalem": 5.04
     },
     "apple": {
-      "center": 14.07,
-      "bnei_brak": 11.65,
-      "north": 13.04,
-      "south": 12.36,
-      "jerusalem": 12.1
+      "center": 14.05,
+      "bnei_brak": 11.4,
+      "north": 13.0,
+      "south": 12.34,
+      "jerusalem": 12.04
     },
     "frozen_peas": {
-      "center": 21.03,
+      "center": 21.02,
       "bnei_brak": 18.9,
-      "north": 20.09,
-      "south": 19.59,
-      "jerusalem": 19.59
+      "north": 20.05,
+      "south": 19.56,
+      "jerusalem": 19.56
     },
     "chicken_breast": {
-      "center": 41.65,
+      "center": 41.72,
       "bnei_brak": 41.4,
-      "north": 41.08,
-      "south": 40.17,
-      "jerusalem": 41.35
+      "north": 41.4,
+      "south": 39.95,
+      "jerusalem": 41.48
     },
     "schnitzel": {
-      "center": 34.94,
-      "bnei_brak": 31.65,
-      "north": 33.26,
-      "south": 32.53,
-      "jerusalem": 32.31
+      "center": 34.92,
+      "bnei_brak": 30.9,
+      "north": 33.19,
+      "south": 32.5,
+      "jerusalem": 32.25
     },
     "hot_dogs": {
-      "center": 20.31,
+      "center": 20.28,
       "bnei_brak": 18.4,
-      "north": 19.8,
-      "south": 18.87,
-      "jerusalem": 18.39
+      "north": 19.74,
+      "south": 18.84,
+      "jerusalem": 18.32
     },
     "sugar": {
       "center": 5.62,
       "bnei_brak": 4.9,
-      "north": 5.33,
-      "south": 5.14,
+      "north": 5.32,
+      "south": 5.13,
       "jerusalem": 5.12
     },
     "salt": {
-      "center": 2.04,
-      "bnei_brak": 1.99,
-      "north": 1.99,
+      "center": 2.03,
+      "bnei_brak": 1.97,
+      "north": 1.98,
       "south": 1.95,
       "jerusalem": 1.94
     },
     "tahini": {
-      "center": 16.62,
+      "center": 16.61,
       "bnei_brak": 15.9,
       "north": 15.81,
-      "south": 15.65,
+      "south": 15.63,
       "jerusalem": 15.65
     },
     "hummus": {
-      "center": 12.84,
-      "bnei_brak": 10.86,
-      "north": 12.09,
-      "south": 11.75,
-      "jerusalem": 11.28
+      "center": 12.83,
+      "bnei_brak": 10.74,
+      "north": 12.05,
+      "south": 11.73,
+      "jerusalem": 11.25
     },
     "chocolate_spread": {
-      "center": 29.32,
+      "center": 29.31,
       "bnei_brak": 27.69,
-      "north": 28.68,
-      "south": 28.09,
-      "jerusalem": 28.31
+      "north": 28.65,
+      "south": 28.06,
+      "jerusalem": 28.3
     },
     "coca_cola": {
       "center": 47.44,
       "bnei_brak": 45.59,
-      "north": 47.08,
-      "south": 46.42,
+      "north": 47.07,
+      "south": 46.4,
       "jerusalem": 46.26
     },
     "water": {
       "center": 17.52,
       "bnei_brak": 16.77,
       "north": 17.08,
-      "south": 16.73,
+      "south": 16.72,
       "jerusalem": 16.81
     },
     "coffee_tasters": {
-      "center": 38.94,
+      "center": 38.93,
       "bnei_brak": 36.65,
-      "north": 37.82,
-      "south": 36.85,
+      "north": 37.8,
+      "south": 36.82,
       "jerusalem": 36.87
     },
     "coffee_turkish": {
-      "center": 20.44,
+      "center": 20.43,
       "bnei_brak": 19.4,
-      "north": 20.16,
-      "south": 19.75,
-      "jerusalem": 19.67
+      "north": 20.14,
+      "south": 19.74,
+      "jerusalem": 19.63
     },
     "tea": {
       "center": 8.58,
       "bnei_brak": 7.78,
-      "north": 8.2,
+      "north": 8.19,
       "south": 7.87,
-      "jerusalem": 7.75
+      "jerusalem": 7.74
     },
     "bamba": {
-      "center": 5.68,
-      "bnei_brak": 4.78,
-      "north": 5.29,
-      "south": 5.03,
-      "jerusalem": 4.74
+      "center": 5.67,
+      "bnei_brak": 4.69,
+      "north": 5.28,
+      "south": 5.02,
+      "jerusalem": 4.73
     },
     "bisli": {
       "center": 5.37,
-      "bnei_brak": 4.71,
-      "north": 5.14,
+      "bnei_brak": 4.68,
+      "north": 5.13,
       "south": 4.92,
-      "jerusalem": 4.61
+      "jerusalem": 4.6
     },
     "para_chocolate": {
-      "center": 9.74,
-      "bnei_brak": 8.86,
-      "north": 9.22,
-      "south": 9.16,
-      "jerusalem": 8.96
+      "center": 9.73,
+      "bnei_brak": 8.76,
+      "north": 9.19,
+      "south": 9.14,
+      "jerusalem": 8.94
     },
     "cookies": {
-      "center": 13.07,
-      "bnei_brak": 9.81,
-      "north": 11.95,
-      "south": 11.44,
-      "jerusalem": 10.55
+      "center": 13.04,
+      "bnei_brak": 9.63,
+      "north": 11.9,
+      "south": 11.42,
+      "jerusalem": 10.51
     }
   },
   "basket_index": {
     "center": 100.0,
-    "bnei_brak": 92.0,
+    "bnei_brak": 91.9,
     "north": 96.2,
-    "south": 93.9,
-    "jerusalem": 93.2
+    "south": 93.8,
+    "jerusalem": 93.3
   },
   "common_product_count": 37,
   "store_count": 863
