@@ -3,7 +3,7 @@
     {
       "id": "cucumber",
       "name": "מלפפון לקג",
-      "change_pct": 42.9,
+      "change_pct": 45.0,
       "base": 6.06,
       "current": 9.61,
       "basis": "index_series"
@@ -11,7 +11,7 @@
     {
       "id": "onion",
       "name": "בצל יבש לקג",
-      "change_pct": 33.4,
+      "change_pct": 33.9,
       "base": 4.4,
       "current": 6.24,
       "basis": "index_series"
@@ -21,13 +21,13 @@
       "name": "עגבניה לקג",
       "change_pct": 27.4,
       "base": 6.6,
-      "current": 9.9,
+      "current": 10.03,
       "basis": "index_series"
     },
     {
       "id": "carrot",
       "name": "גזר ארוז",
-      "change_pct": 25.2,
+      "change_pct": 24.9,
       "base": 3.89,
       "current": 5.35,
       "basis": "index_series"
@@ -205,7 +205,7 @@
     {
       "id": "potato",
       "name": "תפוח אדמה לבן",
-      "change_pct": -4.4,
+      "change_pct": -4.2,
       "base": 6.42,
       "current": 6.46,
       "basis": "index_series"
@@ -245,9 +245,9 @@
     {
       "id": "chicken_breast",
       "name": "חזה עוף טרי לקג",
-      "change_pct": -0.9,
+      "change_pct": -0.8,
       "base": 43.03,
-      "current": 43.4,
+      "current": 43.15,
       "basis": "index_series"
     },
     {
@@ -373,15 +373,6 @@
       "expensive_price": 5.9
     },
     {
-      "id": "tomato",
-      "name": "עגבניה לקג",
-      "gap_pct": 50.6,
-      "cheapest_chain": "yohananof",
-      "cheapest_price": 7.9,
-      "expensive_chain": "tiv_taam",
-      "expensive_price": 11.9
-    },
-    {
       "id": "apple",
       "name": "תפוח עץ לקג",
       "gap_pct": 50.5,
@@ -447,6 +438,15 @@
     {
       "id": "butter",
       "name": "חמאה תנובה 200 גרם",
+      "gap_pct": 33.7,
+      "cheapest_chain": "rami_levy",
+      "cheapest_price": 8.9,
+      "expensive_chain": "tiv_taam",
+      "expensive_price": 11.9
+    },
+    {
+      "id": "tomato",
+      "name": "עגבניה לקג",
       "gap_pct": 33.7,
       "cheapest_chain": "rami_levy",
       "cheapest_price": 8.9,
