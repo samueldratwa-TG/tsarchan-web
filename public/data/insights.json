@@ -3,23 +3,23 @@
     {
       "id": "cucumber",
       "name": "מלפפון לקג",
-      "change_pct": 45.5,
+      "change_pct": 47.4,
       "base": 6.06,
-      "current": 9.61,
+      "current": 9.76,
       "basis": "index_series"
     },
     {
       "id": "onion",
       "name": "בצל יבש לקג",
-      "change_pct": 33.6,
+      "change_pct": 35.5,
       "base": 4.4,
-      "current": 6.23,
+      "current": 6.24,
       "basis": "index_series"
     },
     {
       "id": "tomato",
       "name": "עגבניה לקג",
-      "change_pct": 29.4,
+      "change_pct": 30.6,
       "base": 6.6,
       "current": 10.03,
       "basis": "index_series"
@@ -27,7 +27,7 @@
     {
       "id": "carrot",
       "name": "גזר ארוז",
-      "change_pct": 25.2,
+      "change_pct": 25.7,
       "base": 3.89,
       "current": 5.35,
       "basis": "index_series"
@@ -181,9 +181,9 @@
     {
       "id": "tahini",
       "name": "טחינה גולמית 500 גרם",
-      "change_pct": -5.7,
+      "change_pct": -5.8,
       "base": 16.74,
-      "current": 15.89,
+      "current": 15.86,
       "basis": "index_series"
     },
     {
@@ -197,7 +197,7 @@
     {
       "id": "rice",
       "name": "אורז פרסי סוגת 1 קג",
-      "change_pct": -4.5,
+      "change_pct": -4.8,
       "base": 12.56,
       "current": 11.65,
       "basis": "index_series"
@@ -211,19 +211,19 @@
       "basis": "index_series"
     },
     {
-      "id": "apple",
-      "name": "תפוח עץ לקג",
-      "change_pct": -3.7,
-      "base": 12.59,
-      "current": 12.65,
-      "basis": "index_series"
-    },
-    {
       "id": "sugar",
       "name": "סוכר 1 קג",
       "change_pct": -3.0,
       "base": 5.08,
       "current": 5.34,
+      "basis": "index_series"
+    },
+    {
+      "id": "apple",
+      "name": "תפוח עץ לקג",
+      "change_pct": -2.8,
+      "base": 12.59,
+      "current": 12.78,
       "basis": "index_series"
     },
     {
@@ -237,7 +237,7 @@
     {
       "id": "cottage_5",
       "name": "קוטג' תנובה 5% 250 גרם",
-      "change_pct": -1.6,
+      "change_pct": -1.5,
       "base": 6.14,
       "current": 6.09,
       "basis": "index_series"
@@ -245,7 +245,7 @@
     {
       "id": "chicken_breast",
       "name": "חזה עוף טרי לקג",
-      "change_pct": -1.1,
+      "change_pct": -1.2,
       "base": 43.03,
       "current": 43.15,
       "basis": "index_series"
@@ -427,15 +427,6 @@
       "expensive_price": 13.9
     },
     {
-      "id": "cucumber",
-      "name": "מלפפון לקג",
-      "gap_pct": 38.0,
-      "cheapest_chain": "rami_levy",
-      "cheapest_price": 7.9,
-      "expensive_chain": "yayno_bitan_and_carrefour",
-      "expensive_price": 10.9
-    },
-    {
       "id": "butter",
       "name": "חמאה תנובה 200 גרם",
       "gap_pct": 33.7,
@@ -524,6 +515,15 @@
       "cheapest_price": 29.9,
       "expensive_chain": "yayno_bitan_and_carrefour",
       "expensive_price": 36.9
+    },
+    {
+      "id": "cucumber",
+      "name": "מלפפון לקג",
+      "gap_pct": 22.5,
+      "cheapest_chain": "rami_levy",
+      "cheapest_price": 8.9,
+      "expensive_chain": "yayno_bitan_and_carrefour",
+      "expensive_price": 10.9
     },
     {
       "id": "salt",
