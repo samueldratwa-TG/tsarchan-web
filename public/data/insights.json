@@ -5,7 +5,7 @@
       "name": "מלפפון לקג",
       "change_pct": 47.4,
       "base": 6.06,
-      "current": 9.76,
+      "current": 9.9,
       "basis": "index_series"
     },
     {
@@ -197,7 +197,7 @@
     {
       "id": "rice",
       "name": "אורז פרסי סוגת 1 קג",
-      "change_pct": -4.8,
+      "change_pct": -4.9,
       "base": 12.56,
       "current": 11.65,
       "basis": "index_series"
@@ -245,7 +245,7 @@
     {
       "id": "chicken_breast",
       "name": "חזה עוף טרי לקג",
-      "change_pct": -1.2,
+      "change_pct": -1.3,
       "base": 43.03,
       "current": 43.15,
       "basis": "index_series"
@@ -445,6 +445,15 @@
       "expensive_price": 11.9
     },
     {
+      "id": "cucumber",
+      "name": "מלפפון לקג",
+      "gap_pct": 33.7,
+      "cheapest_chain": "rami_levy",
+      "cheapest_price": 8.9,
+      "expensive_chain": "yayno_bitan_and_carrefour",
+      "expensive_price": 11.9
+    },
+    {
       "id": "sweet_cream",
       "name": "שמנת מתוקה 32% 250 מל",
       "gap_pct": 33.3,
@@ -515,15 +524,6 @@
       "cheapest_price": 29.9,
       "expensive_chain": "yayno_bitan_and_carrefour",
       "expensive_price": 36.9
-    },
-    {
-      "id": "cucumber",
-      "name": "מלפפון לקג",
-      "gap_pct": 22.5,
-      "cheapest_chain": "rami_levy",
-      "cheapest_price": 8.9,
-      "expensive_chain": "yayno_bitan_and_carrefour",
-      "expensive_price": 10.9
     },
     {
       "id": "salt",
