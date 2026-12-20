@@ -9,7 +9,9 @@ export const dynamic = "force-static";
 // The main pages only. For a few weeks from 2026-11-26 this file also listed ~1,550 prerendered
 // product pages (/catalog/<chain>/<barcode>). Those pages were removed in December 2026: crawlers
 // read them tens of thousands of times a day and used up the ISR-read quota of the Vercel team,
-// which every site of the team shares. Do not list per-product URLs here again.
+// which every site of the team shares. A product is now a panel inside /catalog, addressed by a
+// URL fragment (lib/productHash.ts), so it has no URL to list. Do not list per-product URLs here
+// again.
 const PAGES = ["/", "/regions", "/insights", "/catalog", "/methodology"];
 // Pages whose content changes with every daily data update.
 const DAILY = new Set(["/", "/regions", "/insights", "/catalog"]);

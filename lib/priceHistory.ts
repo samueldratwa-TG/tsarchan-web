@@ -22,6 +22,27 @@ export interface PriceHistory {
   t?: number[];
 }
 
+const historyCache = new Map<string, Promise<PriceHistory>>();
+
+/** The history file of one product at one chain, fetched in the browser. The chart and the summary
+ *  both call this and share ONE request. It rejects when the file is missing or malformed (the
+ *  callers then say "no data"); a failed request is not cached, so the next call tries again. */
+export function loadPriceHistory(chain: string, bc: string): Promise<PriceHistory> {
+  const key = `${chain}/${bc}`;
+  let p = historyCache.get(key);
+  if (!p) {
+    p = fetch(`/data/history/${chain}/${encodeURIComponent(bc)}.json`).then(async (r) => {
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      const h = (await r.json()) as PriceHistory;
+      if (!h || !Array.isArray(h.p)) throw new Error("unexpected history file shape");
+      return h;
+    });
+    p.catch(() => historyCache.delete(key));
+    historyCache.set(key, p);
+  }
+  return p;
+}
+
 export interface HistoryDay {
   date: string;
   /** median on a representative day (the line) */

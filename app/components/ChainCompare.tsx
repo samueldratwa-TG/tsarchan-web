@@ -1,6 +1,7 @@
 "use client";
 
 import { CHAIN_NAMES } from "@/lib/catalogNames";
+import { productHash } from "@/lib/productHash";
 
 /** [chain, barcode at that chain, median, min, max, stores] - one catalog.json cell, sorted by
  *  median. */
@@ -12,18 +13,22 @@ const ils = (v: number) => `₪${v.toFixed(2)}`;
  * "The product at other chains" (catalog.json rows[].cells).
  * Like the catalog grid, the cheapest chain is highlighted only on a `comparable` row whose
  * medians differ; a non-comparable row is never presented as a like-for-like comparison.
+ * Another chain's name opens the same product at that chain: the href is the product's fragment
+ * link, and `onSelect` lets the panel make the hop in its own history entry.
  */
 export function ChainCompare({
   chain,
   cells,
   comparable,
   updated,
+  onSelect,
 }: {
   chain: string;
   /** null = the product has no catalog.json row */
   cells: CompareCell[] | null;
   comparable: boolean;
   updated: string;
+  onSelect: (chain: string, bc: string) => void;
 }) {
   const chainHe = CHAIN_NAMES[chain] || chain;
   const meds = (cells || []).map((c) => c[2]);
@@ -35,7 +40,7 @@ export function ChainCompare({
 
   return (
     <section className="bg-white rounded-xl shadow p-3 sm:p-5">
-      <h2 className="text-lg font-bold text-gray-900 mb-1">המוצר ברשתות אחרות</h2>
+      <h3 className="text-lg font-bold text-gray-900 mb-1">המוצר ברשתות אחרות</h3>
       {!cells ? (
         <p className="text-sm text-gray-500">אין נתוני השוואה בין רשתות למוצר זה.</p>
       ) : !comparable ? (
@@ -54,13 +59,25 @@ export function ChainCompare({
               <tr><th>רשת</th><th>חציון</th><th>טווח</th><th>סניפים</th></tr>
             </thead>
             <tbody>
-              {cells.map(([ch, , med, mn, mx, n]) => {
+              {cells.map(([ch, bc, med, mn, mx, n]) => {
                 const cur = ch === chain;
                 const cls = [highlight && med === minMed ? "cx-min" : "", cur ? "cx-cur" : ""].join(" ").trim();
                 return (
                   <tr key={ch} className={cls || undefined}>
                     <td>
-                      {CHAIN_NAMES[ch] || ch}
+                      {cur ? (
+                        CHAIN_NAMES[ch] || ch
+                      ) : (
+                        <a
+                          href={productHash(ch, bc)}
+                          onClick={(e) => {
+                            e.preventDefault();
+                            onSelect(ch, bc);
+                          }}
+                        >
+                          {CHAIN_NAMES[ch] || ch}
+                        </a>
+                      )}
                       {cur ? <span className="cx-b">רשת זו</span> : null}
                     </td>
                     <td>{ils(med)}</td>

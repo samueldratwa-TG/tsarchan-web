@@ -11,14 +11,14 @@ import {
   Tooltip,
   ResponsiveContainer,
 } from "recharts";
-import { expandHistory, type HistoryDay, type PriceHistory } from "@/lib/priceHistory";
+import { expandHistory, loadPriceHistory, type HistoryDay, type PriceHistory } from "@/lib/priceHistory";
 
 /**
  * Daily price history of one product at one chain: the median over the chain's stores (line)
  * and the cheapest-to-dearest store range (band). The series is fetched in the browser from
- * public/data/history/<chain>/<barcode>.json (tsarchan-index/build_catalog_history.py). A day
- * without a fresh price point is a gap - never a joined line, never an interpolated value - and
- * its tooltip says why.
+ * public/data/history/<chain>/<barcode>.json (tsarchan-index/build_catalog_history.py) through
+ * loadPriceHistory, which the summary under the chart shares. A day without a fresh price point
+ * is a gap - never a joined line, never an interpolated value - and its tooltip says why.
  */
 
 const RANGES: { key: string; label: string; days: number | null }[] = [
@@ -117,15 +117,12 @@ export function PriceHistoryChart({ chain, barcode }: { chain: string; barcode: 
 
   useEffect(() => {
     let alive = true;
-    fetch(`/data/history/${chain}/${encodeURIComponent(barcode)}.json`)
-      .then((r) => {
-        if (!r.ok) throw new Error(`HTTP ${r.status}`);
-        return r.json() as Promise<PriceHistory>;
-      })
+    loadPriceHistory(chain, barcode)
       .then((hist) => {
-        if (alive) setState(hist && Array.isArray(hist.p) ? { status: "ok", hist } : { status: "error" });
+        if (alive) setState({ status: "ok", hist });
       })
-      .catch(() => {
+      .catch((err) => {
+        console.error(`price history of ${chain}/${barcode} could not be loaded:`, err);
         if (alive) setState({ status: "error" });
       });
     return () => {

@@ -26,7 +26,7 @@ export function RegionCheapest({ stores, chain }: { stores: Store[]; chain: stri
 
   return (
     <section className="bg-white rounded-xl shadow p-3 sm:p-5">
-      <h2 className="text-lg font-bold text-gray-900 mb-1">הסניף הזול בכל אזור</h2>
+      <h3 className="text-lg font-bold text-gray-900 mb-1">הסניף הזול בכל אזור</h3>
       {regions.length === 0 ? (
         <p className="text-sm text-gray-500">לסניפים של המוצר אין שיוך לאזור.</p>
       ) : (

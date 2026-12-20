@@ -1,6 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { ProductPanel, markOpenedInPage } from "./ProductPanel";
+import { productHash } from "@/lib/productHash";
 
 interface Cell {
   bc: string;
@@ -40,7 +42,13 @@ function rowMinMedian(r: Row): number {
 
 type TipState = { cell: Cell; chain: string; chainHe: string; name: string; x: number; y: number; below: boolean } | null;
 
-export function CatalogTable({ catalog }: { catalog: Catalog }) {
+/**
+ * The catalog grid. A price cell is a fragment link (#<chain>/<barcode>) that opens the product's
+ * detail in ProductPanel, a dialog over the grid. Deliberately NOT a link to a page of its own:
+ * every product URL a crawler can request is a page it will request, again and again.
+ * `basketIds` = ids of the index-basket products (for the panel's badge).
+ */
+export function CatalogTable({ catalog, basketIds }: { catalog: Catalog; basketIds: string[] }) {
   const { chains, chain_names, categories } = catalog;
   const [query, setQuery] = useState("");
   const [sort, setSort] = useState<SortKey>("name");
@@ -105,7 +113,7 @@ export function CatalogTable({ catalog }: { catalog: Catalog }) {
       <div className="bg-blue-50 border border-blue-200 text-blue-900 rounded-lg px-4 py-2.5 text-[13px] mb-4 leading-relaxed">
         כל תא = <b>חציון</b> המחיר בין סניפי הרשת. מעבר עכבר מציג טווח (זול-יקר), ממוצע ומספר סניפים.
         {" "}<b className="text-green-700">ירוק</b> = הרשת הזולה ביותר למוצר, <b className="text-red-600">אדום</b> = היקרה ביותר.
-        החץ הקטן = שינוי שבועי (7 ימים). «—» = המוצר לא קיים ברשת.
+        החץ הקטן = שינוי שבועי (7 ימים). «—» = המוצר לא קיים ברשת. לחיצה על תא מציגה את המחיר בכל סניפי הרשת.
       </div>
 
       {/* table */}
@@ -160,8 +168,11 @@ export function CatalogTable({ catalog }: { catalog: Catalog }) {
             v={tip.cell.chg == null ? "—" : tip.cell.chg === 0 ? "ללא שינוי" : `${tip.cell.chg > 0 ? "+" : ""}${tip.cell.chg}%`}
             ltr={tip.cell.chg != null && tip.cell.chg !== 0}
           />
+          <div className="text-blue-300 text-[11px] mt-1.5">לחץ לפירוט כל הסניפים ←</div>
         </div>
       )}
+
+      <ProductPanel catalog={catalog} basketIds={basketIds} />
     </div>
   );
 }
@@ -219,8 +230,16 @@ function CatalogRow({
         const priceColor = isMin ? "text-green-700" : isMax ? "text-red-600" : "text-gray-700";
         return (
           <td key={c} className={`p-0 text-center ${bg}`}>
-            <div
+            {/* A native <a>, not next/link: only the browser's own fragment navigation fires
+                `hashchange`, which is what opens the panel. */}
+            <a
+              href={productHash(c, cell.bc)}
               className="block py-1.5 px-2"
+              onClick={(e) => {
+                // a plain click opens the panel in this tab (a modified one opens another tab)
+                if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) markOpenedInPage();
+                onLeave(); // the hover tooltip would otherwise stay above the panel
+              }}
               onMouseEnter={(e) => onEnter(e, cell, c, row.name)}
               onMouseLeave={onLeave}
             >
@@ -237,7 +256,7 @@ function CatalogRow({
                   <span className="text-green-600">▼{Math.abs(cell.chg)}%</span>
                 )}
               </span>
-            </div>
+            </a>
           </td>
         );
       })}

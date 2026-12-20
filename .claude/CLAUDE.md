@@ -39,7 +39,8 @@ Hebrew-first (RTL), Next.js 16, Tailwind CSS, Recharts.
 - `/` — Main dashboard: KPI cards, index chart, product table, regional teaser, insights teaser
 - `/regions` — Regional price comparison (5 areas)
 - `/insights` — Price increases/decreases, chain gaps
-- `/catalog` — Full product grid: every tracked product at every chain (median, gaps, weekly change)
+- `/catalog` — Full product grid: every tracked product at every chain (median, gaps, weekly change).
+  A price cell opens that product's detail as a panel over the grid (see below)
 - `/methodology` — How the index is computed
 - `/api/hamadad` — API route fetching index data
 - Any other URL answers 404 from `app/not-found.tsx`.
@@ -50,6 +51,14 @@ Hebrew-first (RTL), Next.js 16, Tailwind CSS, Recharts.
   pauses EVERY project of the team when it is full. They were also ~210 MB of each ~213 MB deploy.
 - Never bring a per-product route back as prerendered (or ISR) pages on Hobby, and never list
   per-product URLs in `app/sitemap.ts`. A static file under `public/` is not an ISR read.
+- The product detail lives in `app/components/ProductPanel.tsx`, a dialog inside `/catalog` opened
+  by the URL fragment `/catalog#<chain>/<barcode>` (`lib/productHash.ts`). A fragment never reaches
+  the server, so a product has no URL a crawler can request. The catalog cells are native
+  `<a href="#...">` links on purpose: next/link does not fire `hashchange`.
+- The panel fetches its data in the browser when it opens: `public/data/catalog_stores_<chain>.json`
+  (one file per chain, the largest ~6 MB raw) and `public/data/history/<chain>/<barcode>.json`.
+- An old product URL answers 404. For a person, `app/components/OldProductForward.tsx` on the 404
+  page then opens the same product inside the catalog; a crawler just gets the 404.
 
 ## Data Files (public/data/)
 - index.csv — Daily price index + CBS CPI
