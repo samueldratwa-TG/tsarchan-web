@@ -78,11 +78,11 @@
       "jerusalem": 8.13
     },
     "rice": {
-      "center": 12.09,
+      "center": 12.08,
       "bnei_brak": 11.85,
-      "north": 11.89,
-      "south": 11.62,
-      "jerusalem": 11.73
+      "north": 11.85,
+      "south": 11.59,
+      "jerusalem": 11.71
     },
     "spaghetti": {
       "center": 6.95,
@@ -106,9 +106,9 @@
       "jerusalem": 9.04
     },
     "cucumber": {
-      "center": 10.79,
+      "center": 10.8,
       "bnei_brak": 9.63,
-      "north": 9.83,
+      "north": 9.85,
       "south": 9.83,
       "jerusalem": 9.42
     },
@@ -157,7 +157,7 @@
     "schnitzel": {
       "center": 34.92,
       "bnei_brak": 30.9,
-      "north": 33.21,
+      "north": 33.23,
       "south": 32.48,
       "jerusalem": 32.25
     },

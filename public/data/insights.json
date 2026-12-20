@@ -3,7 +3,7 @@
     {
       "id": "cucumber",
       "name": "מלפפון לקג",
-      "change_pct": 47.4,
+      "change_pct": 47.5,
       "base": 6.06,
       "current": 9.9,
       "basis": "index_series"
@@ -187,19 +187,19 @@
       "basis": "index_series"
     },
     {
+      "id": "rice",
+      "name": "אורז פרסי סוגת 1 קג",
+      "change_pct": -5.3,
+      "base": 12.56,
+      "current": 11.53,
+      "basis": "index_series"
+    },
+    {
       "id": "coffee_turkish",
       "name": "קפה טורקי עלית 200 גרם",
       "change_pct": -5.2,
       "base": 19.88,
       "current": 19.47,
-      "basis": "index_series"
-    },
-    {
-      "id": "rice",
-      "name": "אורז פרסי סוגת 1 קג",
-      "change_pct": -4.9,
-      "base": 12.56,
-      "current": 11.65,
       "basis": "index_series"
     },
     {
