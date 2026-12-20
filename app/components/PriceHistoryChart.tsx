@@ -15,10 +15,10 @@ import { expandHistory, type HistoryDay, type PriceHistory } from "@/lib/priceHi
 
 /**
  * Daily price history of one product at one chain: the median over the chain's stores (line)
- * and the cheapest-to-dearest store range (band). The series is fetched from
- * public/data/history/<chain>/<barcode>.json (tsarchan-index/build_catalog_history.py), so it is
- * NOT copied into the ~1,550 prerendered pages. A day without a fresh price point is a gap -
- * never a joined line, never an interpolated value - and its tooltip says why.
+ * and the cheapest-to-dearest store range (band). The series is fetched in the browser from
+ * public/data/history/<chain>/<barcode>.json (tsarchan-index/build_catalog_history.py). A day
+ * without a fresh price point is a gap - never a joined line, never an interpolated value - and
+ * its tooltip says why.
  */
 
 const RANGES: { key: string; label: string; days: number | null }[] = [

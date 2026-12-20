@@ -1,5 +1,4 @@
-// Display names shared by the catalog product page (server) and its client components, so the
-// client components import them instead of receiving them as props on each of ~1,550 pages.
+// Display names of the chains and the regions, shared by the catalog's components.
 
 export const CHAIN_NAMES: Record<string, string> = {
   shufersal: "שופרסל", rami_levy: "רמי לוי", yohananof: "יוחננוף", victory: "ויקטורי",

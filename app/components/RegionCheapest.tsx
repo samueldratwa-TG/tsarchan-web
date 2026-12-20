@@ -7,9 +7,7 @@ import type { Store } from "./StoreTable";
 const collator = new Intl.Collator("he", { sensitivity: "base", numeric: true });
 
 /**
- * The cheapest store per region, computed from the page's own store list. It receives the SAME
- * `stores` array as StoreTable, which React serializes once and then references - so this table
- * adds almost nothing to the ~1,550 prerendered pages. Still rendered into the static HTML.
+ * The cheapest store per region, computed from the same `stores` list that StoreTable shows.
  */
 export function RegionCheapest({ stores, chain }: { stores: Store[]; chain: string }) {
   const chainHe = CHAIN_NAMES[chain] || chain;

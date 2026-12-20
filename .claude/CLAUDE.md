@@ -39,7 +39,17 @@ Hebrew-first (RTL), Next.js 16, Tailwind CSS, Recharts.
 - `/` — Main dashboard: KPI cards, index chart, product table, regional teaser, insights teaser
 - `/regions` — Regional price comparison (5 areas)
 - `/insights` — Price increases/decreases, chain gaps
+- `/catalog` — Full product grid: every tracked product at every chain (median, gaps, weekly change)
+- `/methodology` — How the index is computed
 - `/api/hamadad` — API route fetching index data
+- Any other URL answers 404 from `app/not-found.tsx`.
+
+## No per-product pages (removed December 2026)
+- The ~1,550 prerendered product pages (`/catalog/<chain>/<barcode>`) are gone. Crawlers read them
+  tens of thousands of times a day and used up the ISR-read quota of the Vercel Hobby team, which
+  pauses EVERY project of the team when it is full. They were also ~210 MB of each ~213 MB deploy.
+- Never bring a per-product route back as prerendered (or ISR) pages on Hobby, and never list
+  per-product URLs in `app/sitemap.ts`. A static file under `public/` is not an ISR read.
 
 ## Data Files (public/data/)
 - index.csv — Daily price index + CBS CPI

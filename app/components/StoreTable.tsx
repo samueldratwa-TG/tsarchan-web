@@ -11,8 +11,7 @@ export interface Store {
 }
 
 /** One store's row in public/data/stores_<chain>.json (written by build_catalog.py). Fetched
- *  when a row is clicked - deliberately NOT part of the prerendered page, which would copy it
- *  into every one of the ~1,550 product pages. */
+ *  when a row is clicked: one small file per chain, not part of the product's own data. */
 interface StoreDetails {
   name?: string;
   address?: string;
@@ -165,8 +164,8 @@ export function StoreTable({
                 </td>
               </tr>
             ) : (
-              // Deliberately lean markup (classes in globals.css, one delegated handler on the
-              // tbody): these rows are repeated on ~1,550 prerendered pages.
+              // Lean markup (classes in globals.css, one delegated handler on the tbody): a
+              // chain can list several hundred stores.
               visible.map((s) => (
                 <tr key={s.store} data-s={s.store} tabIndex={0} className="st-r">
                   <td>{s.name}</td>

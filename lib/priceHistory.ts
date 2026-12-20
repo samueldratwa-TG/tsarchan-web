@@ -1,6 +1,6 @@
 // Price history of one product at one chain: public/data/history/<chain>/<barcode>.json, written
-// daily by tsarchan-index/build_catalog_history.py. Shared by the product page (server: the text
-// summary, read at build time) and PriceHistoryChart (client: fetched in the browser).
+// daily by tsarchan-index/build_catalog_history.py. Shared by PriceHistoryChart and the text
+// summary beside it.
 
 export type GapReason = "held" | "same" | "low" | "none";
 

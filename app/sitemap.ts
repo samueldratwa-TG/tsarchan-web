@@ -2,15 +2,14 @@ import type { MetadataRoute } from "next";
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { SITE_URL } from "@/lib/site";
-import { catalogPageParams, catalogPagePath } from "@/lib/catalogPages";
 
 // Built once per deploy; the madad-daily run deploys after every data update.
 export const dynamic = "force-static";
 
-// The main pages, then every prerendered catalog product page (/catalog/<chain>/<barcode>, ~1,550).
-// Until 2026-11-26 only the main pages were listed (Samuel, 2026-10-22: Google did not know the site
-// yet and the product pages were thin). Samuel approved adding the product pages once they carried a
-// price history, a summary, a cross-chain comparison and structured data (2026-11-26).
+// The main pages only. For a few weeks from 2026-11-26 this file also listed ~1,550 prerendered
+// product pages (/catalog/<chain>/<barcode>). Those pages were removed in December 2026: crawlers
+// read them tens of thousands of times a day and used up the ISR-read quota of the Vercel team,
+// which every site of the team shares. Do not list per-product URLs here again.
 const PAGES = ["/", "/regions", "/insights", "/catalog", "/methodology"];
 // Pages whose content changes with every daily data update.
 const DAILY = new Set(["/", "/regions", "/insights", "/catalog"]);
@@ -32,17 +31,9 @@ function lastDataDate(): Date | undefined {
 export default function sitemap(): MetadataRoute.Sitemap {
   const dataDate = lastDataDate();
   const lastModified = dataDate ? { lastModified: dataDate } : {};
-  const main = PAGES.map((p) => ({
+  return PAGES.map((p) => ({
     // "/" matches the home canonical, which has no trailing slash.
     url: p === "/" ? SITE_URL : `${SITE_URL}${p}`,
     ...(DAILY.has(p) ? lastModified : {}),
   }));
-  // Same list as the product page's generateStaticParams; the URL is the page's canonical
-  // (metadataBase + "./" in app/layout.tsx), so the two match character for character.
-  // Prices on these pages change with every daily update, like the main data pages.
-  const products = catalogPageParams().map(({ chain, barcode }) => ({
-    url: `${SITE_URL}${catalogPagePath(chain, barcode)}`,
-    ...lastModified,
-  }));
-  return [...main, ...products];
 }

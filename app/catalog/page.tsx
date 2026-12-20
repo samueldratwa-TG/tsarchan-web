@@ -7,7 +7,7 @@ import { CatalogTable, type Catalog } from "../components/CatalogTable";
 
 export const metadata: Metadata = {
   title: "קטלוג המוצרים המלא | מדד על מחירי מזון",
-  description: "כל המוצרים שאנו מתעדים בכל רשת - מחיר חציוני, פערים בין רשתות ושינוי שבועי, עם פירוט מחירים בכל סניף.",
+  description: "כל המוצרים שאנו מתעדים בכל רשת - מחיר חציוני, פערים בין רשתות ושינוי שבועי.",
 };
 
 async function loadCatalog(): Promise<Catalog> {
@@ -46,7 +46,6 @@ export default async function CatalogPage() {
           {catalog.counts.single > 0
             ? ` ${catalog.counts.single} מוצרים מופיעים ברשת אחת בלבד ולכן אין עבורם השוואה בין רשתות.`
             : " כל המוצרים בקטלוג נמכרים בשתי רשתות לפחות, כך שניתן להשוות את מחיריהם בין הרשתות."}
-          {" "}שמות וכתובות הסניפים נכונים למועד העדכון האחרון של מאגר הסניפים ועשויים להתעדכן בפיגור.
         </p>
       </main>
       <Footer />

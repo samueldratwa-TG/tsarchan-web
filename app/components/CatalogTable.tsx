@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useMemo, useState } from "react";
 
 interface Cell {
@@ -106,7 +105,7 @@ export function CatalogTable({ catalog }: { catalog: Catalog }) {
       <div className="bg-blue-50 border border-blue-200 text-blue-900 rounded-lg px-4 py-2.5 text-[13px] mb-4 leading-relaxed">
         כל תא = <b>חציון</b> המחיר בין סניפי הרשת. מעבר עכבר מציג טווח (זול-יקר), ממוצע ומספר סניפים.
         {" "}<b className="text-green-700">ירוק</b> = הרשת הזולה ביותר למוצר, <b className="text-red-600">אדום</b> = היקרה ביותר.
-        החץ הקטן = שינוי שבועי (7 ימים). «—» = המוצר לא קיים ברשת. לחיצה על תא מציגה את המחיר בכל סניפי הרשת.
+        החץ הקטן = שינוי שבועי (7 ימים). «—» = המוצר לא קיים ברשת.
       </div>
 
       {/* table */}
@@ -161,7 +160,6 @@ export function CatalogTable({ catalog }: { catalog: Catalog }) {
             v={tip.cell.chg == null ? "—" : tip.cell.chg === 0 ? "ללא שינוי" : `${tip.cell.chg > 0 ? "+" : ""}${tip.cell.chg}%`}
             ltr={tip.cell.chg != null && tip.cell.chg !== 0}
           />
-          <div className="text-blue-300 text-[11px] mt-1.5">לחץ לפירוט כל הסניפים ←</div>
         </div>
       )}
     </div>
@@ -221,8 +219,7 @@ function CatalogRow({
         const priceColor = isMin ? "text-green-700" : isMax ? "text-red-600" : "text-gray-700";
         return (
           <td key={c} className={`p-0 text-center ${bg}`}>
-            <Link
-              href={`/catalog/${c}/${encodeURIComponent(cell.bc)}`}
+            <div
               className="block py-1.5 px-2"
               onMouseEnter={(e) => onEnter(e, cell, c, row.name)}
               onMouseLeave={onLeave}
@@ -240,7 +237,7 @@ function CatalogRow({
                   <span className="text-green-600">▼{Math.abs(cell.chg)}%</span>
                 )}
               </span>
-            </Link>
+            </div>
           </td>
         );
       })}

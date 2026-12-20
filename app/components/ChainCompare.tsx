@@ -1,18 +1,15 @@
 "use client";
 
-import Link from "next/link";
 import { CHAIN_NAMES } from "@/lib/catalogNames";
 
 /** [chain, barcode at that chain, median, min, max, stores] - one catalog.json cell, sorted by
- *  median. Tuples rather than objects: this prop is serialized into every product page. */
+ *  median. */
 export type CompareCell = [string, string, number, number, number, number];
 
 const ils = (v: number) => `₪${v.toFixed(2)}`;
 
 /**
- * "The product at other chains" (catalog.json rows[].cells). A client component only so its data
- * travels as compact tuples instead of a server-rendered element tree in each page's RSC copies;
- * it is still rendered into the static HTML.
+ * "The product at other chains" (catalog.json rows[].cells).
  * Like the catalog grid, the cheapest chain is highlighted only on a `comparable` row whose
  * medians differ; a non-comparable row is never presented as a like-for-like comparison.
  */
@@ -57,13 +54,13 @@ export function ChainCompare({
               <tr><th>רשת</th><th>חציון</th><th>טווח</th><th>סניפים</th></tr>
             </thead>
             <tbody>
-              {cells.map(([ch, bc, med, mn, mx, n]) => {
+              {cells.map(([ch, , med, mn, mx, n]) => {
                 const cur = ch === chain;
                 const cls = [highlight && med === minMed ? "cx-min" : "", cur ? "cx-cur" : ""].join(" ").trim();
                 return (
                   <tr key={ch} className={cls || undefined}>
                     <td>
-                      {cur ? CHAIN_NAMES[ch] : <Link href={`/catalog/${ch}/${encodeURIComponent(bc)}`}>{CHAIN_NAMES[ch] || ch}</Link>}
+                      {CHAIN_NAMES[ch] || ch}
                       {cur ? <span className="cx-b">רשת זו</span> : null}
                     </td>
                     <td>{ils(med)}</td>

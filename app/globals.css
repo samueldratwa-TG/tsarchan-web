@@ -10,10 +10,8 @@
   --moved-banner-button-fg: #ffffff;
 }
 
-/* Store table rows on the ~1,550 prerendered product pages (app/components/StoreTable.tsx).
-   Short class names on purpose: this markup repeats for every store on every page (and the
-   site keeps ~a week of ~200 MB deploys in a 10 GB quota), so a long utility list per row
-   costs megabytes per deploy. */
+/* Store table rows (app/components/StoreTable.tsx). One short class per row instead of a long
+   utility list: a chain can list several hundred stores. */
 .st-r {
   @apply border-b border-gray-100 cursor-pointer hover:bg-blue-50/60 focus-visible:bg-blue-50/60 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-blue-300;
 }
@@ -33,8 +31,8 @@
   @apply bg-red-50 text-red-600;
 }
 
-/* The two small tables on the product pages ("the product at other chains", "cheapest store per
-   region"). Short class names for the same reason as .st-r above. */
+/* The two small tables of a product's detail ("the product at other chains", "cheapest store per
+   region"). */
 .cx {
   @apply w-full text-[13px] border-collapse;
 }
