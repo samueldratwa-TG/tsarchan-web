@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useId, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { Component, useEffect, useId, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import type { Catalog } from "./CatalogTable";
 import { StoreTable, type Store } from "./StoreTable";
 import { PriceHistoryChart } from "./PriceHistoryChart";
@@ -35,7 +35,13 @@ type ChainFile = Record<string, Entry>;
 
 function isEntry(e: unknown): e is Entry {
   const x = e as Partial<Entry> | null;
-  return !!x && typeof x.name === "string" && !!x.stats && typeof x.stats.median === "number" && Array.isArray(x.stores);
+  return (
+    !!x &&
+    typeof x.name === "string" &&
+    !!x.stats &&
+    [x.stats.median, x.stats.mean, x.stats.min, x.stats.max, x.stats.stores].every(Number.isFinite) &&
+    Array.isArray(x.stores)
+  );
 }
 
 const CHAINS = Object.keys(CHAIN_NAMES);
@@ -119,6 +125,11 @@ export function ProductPanel({ catalog, basketIds }: { catalog: Catalog; basketI
   // right after hydration, so a direct load of /catalog#<chain>/<barcode> opens the panel.
   const hash = useSyncExternalStore(subscribeHash, readHash, readServerHash);
   const product = useMemo(() => parseProductHash(hash), [hash]);
+  // A stale true (the panel closed by Back or a hash edit, not by closePanel) would make a later
+  // close go one step back in history.
+  useEffect(() => {
+    if (!product) openedInPage = false;
+  }, [product]);
   if (!product) return null;
   return <PanelDialog product={product} catalog={catalog} basketIds={basketIds} />;
 }
@@ -180,6 +191,25 @@ function PanelDialog({ product, catalog, basketIds }: { product: ProductRef; cat
     const overflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Tab") {
+        // Keep the focus inside the topmost dialog: the store dialog (StoreTable) when open, else this one.
+        const dialogs = document.querySelectorAll<HTMLElement>('[role="dialog"]');
+        const top = dialogs[dialogs.length - 1];
+        if (!top) return;
+        const items = Array.from(
+          top.querySelectorAll<HTMLElement>(
+            'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+          )
+        ).filter((el) => el.getClientRects().length > 0);
+        if (items.length === 0) return;
+        const edge = e.shiftKey ? items[0] : items[items.length - 1];
+        const active = document.activeElement;
+        if (!active || !top.contains(active) || active === edge) {
+          e.preventDefault();
+          (e.shiftKey ? items[items.length - 1] : items[0]).focus();
+        }
+        return;
+      }
       if (e.key !== "Escape") return;
       // The store dialog (StoreTable) opens above this one and closes itself on Escape.
       if (document.querySelectorAll('[role="dialog"]').length !== 1) return;
@@ -229,9 +259,11 @@ function PanelDialog({ product, catalog, basketIds }: { product: ProductRef; cat
             <h2 id={titleId} className="text-lg sm:text-xl font-bold text-gray-900 leading-snug break-words">
               {title} <span className="text-blue-600 whitespace-nowrap">· {chainHe}</span>
             </h2>
-            <p className="text-xs sm:text-sm text-gray-500">
-              מחירי המוצר בכל סניפי הרשת{date ? ` · ${date}` : ""}
-            </p>
+            {!current || entry ? (
+              <p className="text-xs sm:text-sm text-gray-500">
+                מחירי המוצר בכל סניפי הרשת{date ? ` · ${date}` : ""}
+              </p>
+            ) : null}
           </div>
           <button
             ref={closeRef}
@@ -288,20 +320,50 @@ function PanelDialog({ product, catalog, basketIds }: { product: ProductRef; cat
           ) : (
             // Keyed by product: the store filters, the chart's range and the history state all
             // start afresh on a hop to another chain.
-            <ProductBody
-              key={key}
-              chain={chain}
-              bc={bc}
-              entry={current.entry}
-              row={row}
-              catalog={catalog}
-              basketIds={basketIds}
-            />
+            <ProductBoundary key={key}>
+              <ProductBody
+                chain={chain}
+                bc={bc}
+                entry={current.entry}
+                row={row}
+                catalog={catalog}
+                basketIds={basketIds}
+              />
+            </ProductBoundary>
           )}
         </div>
       </div>
     </div>
   );
+}
+
+/** A render failure in the product body must not take the catalog page down with it. */
+class ProductBoundary extends Component<{ children: ReactNode }, { failed: boolean }> {
+  state = { failed: false };
+
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+
+  componentDidCatch(error: unknown) {
+    console.error("product panel failed to render:", error);
+  }
+
+  render() {
+    if (!this.state.failed) return this.props.children;
+    return (
+      <div className="rounded-xl bg-white border border-dashed border-gray-300 p-6 text-center">
+        <p className="text-sm text-gray-600 mb-4">אין נתונים: פרטי המוצר אינם זמינים כרגע.</p>
+        <button
+          type="button"
+          onClick={closePanel}
+          className="text-sm font-semibold px-4 py-2 rounded-lg bg-blue-600 text-white hover:bg-blue-700"
+        >
+          חזרה לקטלוג
+        </button>
+      </div>
+    );
+  }
 }
 
 function ProductBody({

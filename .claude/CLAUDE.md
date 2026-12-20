@@ -77,3 +77,5 @@ None required for the app itself.
 npx next build && npx vercel --prod --yes --archive=tgz
 (`--archive=tgz` is required on Windows. The CLI ships the WORKING TREE; the madad-daily
 scheduled task deploys it every day ~09:00, so never leave the tree half-edited across that time.)
+- After deleting or renaming a route, delete `.next/dev/types` before `next build`: tsconfig includes it, and the
+  types an old `next dev` run left there still import the removed page, which fails the build's type check.
