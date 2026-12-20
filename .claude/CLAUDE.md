@@ -57,8 +57,12 @@ Hebrew-first (RTL), Next.js 16, Tailwind CSS, Recharts.
   `<a href="#...">` links on purpose: next/link does not fire `hashchange`.
 - The panel fetches its data in the browser when it opens: `public/data/catalog_stores_<chain>.json`
   (one file per chain, the largest ~6 MB raw) and `public/data/history/<chain>/<barcode>.json`.
-- An old product URL answers 404. For a person, `app/components/OldProductForward.tsx` on the 404
-  page then opens the same product inside the catalog; a crawler just gets the 404.
+- An old product URL answers 404. For a person, `app/components/OldProductLink.tsx` on the 404
+  page shows a link to the same product inside the catalog. It is a link to click and never an
+  automatic redirect: some crawlers run the page's scripts, and a redirect would turn every dead
+  URL they request into a load of `/catalog` plus a chain's store file.
+- Never link from a page to many other prerendered pages with `next/link` and its default
+  prefetch: one visit to the old `/catalog` grid made 418 prefetch requests for product pages.
 
 ## Data Files (public/data/)
 - index.csv — Daily price index + CBS CPI
