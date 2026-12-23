@@ -3,25 +3,25 @@
     {
       "id": "cucumber",
       "name": "מלפפון לקג",
-      "change_pct": 51.3,
+      "change_pct": 57.8,
       "base": 6.06,
-      "current": 10.04,
+      "current": 10.76,
       "basis": "index_series"
     },
     {
       "id": "onion",
       "name": "בצל יבש לקג",
-      "change_pct": 37.0,
+      "change_pct": 39.1,
       "base": 4.4,
-      "current": 6.36,
+      "current": 6.61,
       "basis": "index_series"
     },
     {
       "id": "tomato",
       "name": "עגבניה לקג",
-      "change_pct": 27.6,
+      "change_pct": 28.0,
       "base": 6.6,
-      "current": 9.9,
+      "current": 10.03,
       "basis": "index_series"
     },
     {
@@ -205,7 +205,7 @@
     {
       "id": "potato",
       "name": "תפוח אדמה לבן",
-      "change_pct": -4.4,
+      "change_pct": -4.2,
       "base": 6.42,
       "current": 6.46,
       "basis": "index_series"
@@ -267,6 +267,14 @@
       "basis": "index_series"
     },
     {
+      "id": "chocolate_spread",
+      "name": "ממרח שוקולד השחר",
+      "change_pct": -0.7,
+      "base": 28.25,
+      "current": 28.5,
+      "basis": "index_series"
+    },
+    {
       "id": "coffee_tasters",
       "name": "טסטרס צויס 200 גרם",
       "change_pct": -0.7,
@@ -283,17 +291,9 @@
       "basis": "index_series"
     },
     {
-      "id": "chocolate_spread",
-      "name": "ממרח שוקולד השחר",
-      "change_pct": -0.4,
-      "base": 28.25,
-      "current": 28.63,
-      "basis": "index_series"
-    },
-    {
       "id": "bisli",
       "name": "ביסלי גריל 70 גרם",
-      "change_pct": -0.4,
+      "change_pct": -0.2,
       "base": 4.84,
       "current": 4.7,
       "basis": "index_series"
@@ -382,15 +382,6 @@
       "expensive_price": 5.9
     },
     {
-      "id": "tomato",
-      "name": "עגבניה לקג",
-      "gap_pct": 50.6,
-      "cheapest_chain": "rami_levy",
-      "cheapest_price": 7.9,
-      "expensive_chain": "tiv_taam",
-      "expensive_price": 11.9
-    },
-    {
       "id": "apple",
       "name": "תפוח עץ לקג",
       "gap_pct": 50.5,
@@ -445,12 +436,21 @@
       "expensive_price": 11.9
     },
     {
+      "id": "tomato",
+      "name": "עגבניה לקג",
+      "gap_pct": 33.7,
+      "cheapest_chain": "rami_levy",
+      "cheapest_price": 8.9,
+      "expensive_chain": "tiv_taam",
+      "expensive_price": 11.9
+    },
+    {
       "id": "cucumber",
       "name": "מלפפון לקג",
       "gap_pct": 33.7,
       "cheapest_chain": "rami_levy",
       "cheapest_price": 8.9,
-      "expensive_chain": "yayno_bitan_and_carrefour",
+      "expensive_chain": "shufersal",
       "expensive_price": 11.9
     },
     {
@@ -526,6 +526,15 @@
       "expensive_price": 36.9
     },
     {
+      "id": "chocolate_spread",
+      "name": "ממרח שוקולד השחר",
+      "gap_pct": 16.6,
+      "cheapest_chain": "rami_levy",
+      "cheapest_price": 26.5,
+      "expensive_chain": "yayno_bitan_and_carrefour",
+      "expensive_price": 30.9
+    },
+    {
       "id": "salt",
       "name": "מלח שולחן סלית 1 קג",
       "gap_pct": 16.1,
@@ -533,15 +542,6 @@
       "cheapest_price": 1.8,
       "expensive_chain": "shufersal",
       "expensive_price": 2.09
-    },
-    {
-      "id": "chocolate_spread",
-      "name": "ממרח שוקולד השחר",
-      "gap_pct": 12.8,
-      "cheapest_chain": "rami_levy",
-      "cheapest_price": 27.4,
-      "expensive_chain": "yayno_bitan_and_carrefour",
-      "expensive_price": 30.9
     },
     {
       "id": "water",

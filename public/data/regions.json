@@ -99,28 +99,28 @@
       "jerusalem": 6.31
     },
     "tomato": {
-      "center": 10.58,
+      "center": 10.6,
       "bnei_brak": 9.54,
       "north": 9.51,
-      "south": 9.12,
-      "jerusalem": 9.03
+      "south": 9.14,
+      "jerusalem": 9.1
     },
     "cucumber": {
-      "center": 11.03,
-      "bnei_brak": 9.72,
-      "north": 10.0,
-      "south": 10.04,
-      "jerusalem": 9.66
+      "center": 11.68,
+      "bnei_brak": 9.81,
+      "north": 10.9,
+      "south": 10.56,
+      "jerusalem": 10.26
     },
     "onion": {
-      "center": 6.67,
+      "center": 6.86,
       "bnei_brak": 6.5,
-      "north": 6.06,
-      "south": 5.88,
-      "jerusalem": 6.17
+      "north": 6.37,
+      "south": 6.12,
+      "jerusalem": 6.36
     },
     "potato": {
-      "center": 6.82,
+      "center": 6.83,
       "bnei_brak": 5.68,
       "north": 6.31,
       "south": 5.98,
@@ -137,18 +137,18 @@
       "center": 14.03,
       "bnei_brak": 11.4,
       "north": 13.0,
-      "south": 12.32,
+      "south": 12.31,
       "jerusalem": 12.04
     },
     "frozen_peas": {
-      "center": 21.0,
+      "center": 20.99,
       "bnei_brak": 18.9,
-      "north": 20.05,
+      "north": 20.04,
       "south": 19.56,
       "jerusalem": 19.56
     },
     "chicken_breast": {
-      "center": 41.76,
+      "center": 41.75,
       "bnei_brak": 41.4,
       "north": 41.41,
       "south": 40.2,
@@ -185,7 +185,7 @@
     "tahini": {
       "center": 16.6,
       "bnei_brak": 15.9,
-      "north": 15.81,
+      "north": 15.8,
       "south": 15.63,
       "jerusalem": 15.66
     },
@@ -197,11 +197,11 @@
       "jerusalem": 11.25
     },
     "chocolate_spread": {
-      "center": 29.32,
+      "center": 29.28,
       "bnei_brak": 27.69,
-      "north": 28.65,
-      "south": 28.06,
-      "jerusalem": 28.3
+      "north": 28.58,
+      "south": 27.96,
+      "jerusalem": 28.08
     },
     "coca_cola": {
       "center": 47.43,
@@ -220,7 +220,7 @@
     "coffee_tasters": {
       "center": 38.93,
       "bnei_brak": 36.65,
-      "north": 37.79,
+      "north": 37.78,
       "south": 36.82,
       "jerusalem": 36.87
     },
@@ -232,7 +232,7 @@
       "jerusalem": 19.66
     },
     "tea": {
-      "center": 8.58,
+      "center": 8.59,
       "bnei_brak": 7.78,
       "north": 8.2,
       "south": 7.87,
@@ -256,20 +256,20 @@
       "center": 9.72,
       "bnei_brak": 8.76,
       "north": 9.19,
-      "south": 9.14,
+      "south": 9.12,
       "jerusalem": 8.96
     },
     "cookies": {
       "center": 13.04,
       "bnei_brak": 9.63,
-      "north": 11.9,
+      "north": 11.92,
       "south": 11.4,
       "jerusalem": 10.51
     }
   },
   "basket_index": {
     "center": 100.0,
-    "bnei_brak": 91.9,
+    "bnei_brak": 91.8,
     "north": 96.3,
     "south": 93.9,
     "jerusalem": 93.3
