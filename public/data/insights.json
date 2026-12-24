@@ -3,23 +3,23 @@
     {
       "id": "cucumber",
       "name": "מלפפון לקג",
-      "change_pct": 57.8,
+      "change_pct": 58.3,
       "base": 6.06,
-      "current": 10.76,
+      "current": 10.61,
       "basis": "index_series"
     },
     {
       "id": "onion",
       "name": "בצל יבש לקג",
-      "change_pct": 39.1,
+      "change_pct": 39.5,
       "base": 4.4,
-      "current": 6.61,
+      "current": 6.65,
       "basis": "index_series"
     },
     {
       "id": "tomato",
       "name": "עגבניה לקג",
-      "change_pct": 28.0,
+      "change_pct": 30.0,
       "base": 6.6,
       "current": 10.03,
       "basis": "index_series"
@@ -27,9 +27,9 @@
     {
       "id": "carrot",
       "name": "גזר ארוז",
-      "change_pct": 27.0,
+      "change_pct": 27.2,
       "base": 3.89,
-      "current": 5.48,
+      "current": 5.46,
       "basis": "index_series"
     },
     {
@@ -189,7 +189,7 @@
     {
       "id": "rice",
       "name": "אורז פרסי סוגת 1 קג",
-      "change_pct": -5.5,
+      "change_pct": -5.4,
       "base": 12.56,
       "current": 11.53,
       "basis": "index_series"
@@ -205,9 +205,9 @@
     {
       "id": "potato",
       "name": "תפוח אדמה לבן",
-      "change_pct": -4.2,
+      "change_pct": -4.0,
       "base": 6.42,
-      "current": 6.46,
+      "current": 6.41,
       "basis": "index_series"
     },
     {
@@ -245,7 +245,7 @@
     {
       "id": "chicken_breast",
       "name": "חזה עוף טרי לקג",
-      "change_pct": -1.1,
+      "change_pct": -1.2,
       "base": 43.03,
       "current": 43.15,
       "basis": "index_series"
@@ -301,6 +301,15 @@
   ],
   "biggest_chain_gap": [
     {
+      "id": "cucumber",
+      "name": "מלפפון לקג",
+      "gap_pct": 87.0,
+      "cheapest_chain": "rami_levy",
+      "cheapest_price": 6.9,
+      "expensive_chain": "shufersal",
+      "expensive_price": 12.9
+    },
+    {
       "id": "couscous",
       "name": "קוסקוס אסם 500 גרם",
       "gap_pct": 81.6,
@@ -337,6 +346,15 @@
       "expensive_price": 7.9
     },
     {
+      "id": "carrot",
+      "name": "גזר ארוז",
+      "gap_pct": 56.8,
+      "cheapest_chain": "rami_levy",
+      "cheapest_price": 4.4,
+      "expensive_chain": "victory",
+      "expensive_price": 6.9
+    },
+    {
       "id": "cookies",
       "name": "פתי בר אסם 500 גרם",
       "gap_pct": 56.2,
@@ -353,15 +371,6 @@
       "cheapest_price": 14.9,
       "expensive_chain": "shufersal",
       "expensive_price": 22.9
-    },
-    {
-      "id": "carrot",
-      "name": "גזר ארוז",
-      "gap_pct": 53.3,
-      "cheapest_chain": "rami_levy",
-      "cheapest_price": 4.5,
-      "expensive_chain": "victory",
-      "expensive_price": 6.9
     },
     {
       "id": "chicken_breast",
@@ -442,15 +451,6 @@
       "cheapest_chain": "rami_levy",
       "cheapest_price": 8.9,
       "expensive_chain": "tiv_taam",
-      "expensive_price": 11.9
-    },
-    {
-      "id": "cucumber",
-      "name": "מלפפון לקג",
-      "gap_pct": 33.7,
-      "cheapest_chain": "rami_levy",
-      "cheapest_price": 8.9,
-      "expensive_chain": "shufersal",
       "expensive_price": 11.9
     },
     {
