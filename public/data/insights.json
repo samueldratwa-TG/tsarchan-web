@@ -3,15 +3,15 @@
     {
       "id": "cucumber",
       "name": "מלפפון לקג",
-      "change_pct": 58.3,
+      "change_pct": 63.0,
       "base": 6.06,
-      "current": 10.61,
+      "current": 11.04,
       "basis": "index_series"
     },
     {
       "id": "onion",
       "name": "בצל יבש לקג",
-      "change_pct": 39.5,
+      "change_pct": 42.5,
       "base": 4.4,
       "current": 6.65,
       "basis": "index_series"
@@ -19,7 +19,7 @@
     {
       "id": "tomato",
       "name": "עגבניה לקג",
-      "change_pct": 30.0,
+      "change_pct": 31.2,
       "base": 6.6,
       "current": 10.03,
       "basis": "index_series"
@@ -29,7 +29,7 @@
       "name": "גזר ארוז",
       "change_pct": 27.2,
       "base": 3.89,
-      "current": 5.46,
+      "current": 5.48,
       "basis": "index_series"
     },
     {
@@ -183,13 +183,13 @@
       "name": "טחינה גולמית 500 גרם",
       "change_pct": -5.8,
       "base": 16.74,
-      "current": 15.86,
+      "current": 15.93,
       "basis": "index_series"
     },
     {
       "id": "rice",
       "name": "אורז פרסי סוגת 1 קג",
-      "change_pct": -5.4,
+      "change_pct": -5.5,
       "base": 12.56,
       "current": 11.53,
       "basis": "index_series"
@@ -211,19 +211,19 @@
       "basis": "index_series"
     },
     {
-      "id": "apple",
-      "name": "תפוח עץ לקג",
-      "change_pct": -3.7,
-      "base": 12.59,
-      "current": 12.65,
-      "basis": "index_series"
-    },
-    {
       "id": "sugar",
       "name": "סוכר 1 קג",
       "change_pct": -3.0,
       "base": 5.08,
       "current": 5.34,
+      "basis": "index_series"
+    },
+    {
+      "id": "apple",
+      "name": "תפוח עץ לקג",
+      "change_pct": -2.8,
+      "base": 12.59,
+      "current": 12.78,
       "basis": "index_series"
     },
     {
@@ -245,7 +245,7 @@
     {
       "id": "chicken_breast",
       "name": "חזה עוף טרי לקג",
-      "change_pct": -1.2,
+      "change_pct": -1.5,
       "base": 43.03,
       "current": 43.15,
       "basis": "index_series"
@@ -259,19 +259,19 @@
       "basis": "index_series"
     },
     {
+      "id": "chocolate_spread",
+      "name": "ממרח שוקולד השחר",
+      "change_pct": -0.8,
+      "base": 28.25,
+      "current": 28.5,
+      "basis": "index_series"
+    },
+    {
       "id": "water",
       "name": "מים נביעות 6x1.5 ליטר",
       "change_pct": -0.8,
       "base": 16.76,
       "current": 16.77,
-      "basis": "index_series"
-    },
-    {
-      "id": "chocolate_spread",
-      "name": "ממרח שוקולד השחר",
-      "change_pct": -0.7,
-      "base": 28.25,
-      "current": 28.5,
       "basis": "index_series"
     },
     {
@@ -300,15 +300,6 @@
     }
   ],
   "biggest_chain_gap": [
-    {
-      "id": "cucumber",
-      "name": "מלפפון לקג",
-      "gap_pct": 87.0,
-      "cheapest_chain": "rami_levy",
-      "cheapest_price": 6.9,
-      "expensive_chain": "shufersal",
-      "expensive_price": 12.9
-    },
     {
       "id": "couscous",
       "name": "קוסקוס אסם 500 גרם",
@@ -346,15 +337,6 @@
       "expensive_price": 7.9
     },
     {
-      "id": "carrot",
-      "name": "גזר ארוז",
-      "gap_pct": 56.8,
-      "cheapest_chain": "rami_levy",
-      "cheapest_price": 4.4,
-      "expensive_chain": "victory",
-      "expensive_price": 6.9
-    },
-    {
       "id": "cookies",
       "name": "פתי בר אסם 500 גרם",
       "gap_pct": 56.2,
@@ -371,6 +353,15 @@
       "cheapest_price": 14.9,
       "expensive_chain": "shufersal",
       "expensive_price": 22.9
+    },
+    {
+      "id": "carrot",
+      "name": "גזר ארוז",
+      "gap_pct": 53.3,
+      "cheapest_chain": "rami_levy",
+      "cheapest_price": 4.5,
+      "expensive_chain": "victory",
+      "expensive_price": 6.9
     },
     {
       "id": "chicken_breast",
@@ -461,6 +452,15 @@
       "cheapest_price": 6.9,
       "expensive_chain": "shufersal",
       "expensive_price": 9.2
+    },
+    {
+      "id": "cucumber",
+      "name": "מלפפון לקג",
+      "gap_pct": 30.3,
+      "cheapest_chain": "rami_levy",
+      "cheapest_price": 9.9,
+      "expensive_chain": "shufersal",
+      "expensive_price": 12.9
     },
     {
       "id": "yogurt",
