@@ -15,29 +15,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 320,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 96,
-          "as_of": "2026-12-25"
+          "n_stores": 97,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 7.31,
       "change_pct": 5.5,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "cottage_5",
@@ -53,30 +53,30 @@
       },
       "chain_meta": {
         "shufersal": {
-          "n_stores": 283,
-          "as_of": "2026-12-25"
+          "n_stores": 285,
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 96,
-          "as_of": "2026-12-25"
+          "n_stores": 97,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 6.08,
       "change_pct": -1.5,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "gevina_levana_5",
@@ -92,30 +92,30 @@
       },
       "chain_meta": {
         "shufersal": {
-          "n_stores": 127,
-          "as_of": "2026-12-25"
+          "n_stores": 125,
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 74,
-          "as_of": "2026-12-25"
+          "n_stores": 76,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
-          "n_stores": 39,
-          "as_of": "2026-12-25"
+          "n_stores": 38,
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 62,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 112,
-          "as_of": "2026-12-25"
+          "n_stores": 106,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 5.85,
       "change_pct": 0.5,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "emek_28",
@@ -132,29 +132,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 260,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 96,
-          "as_of": "2026-12-25"
+          "n_stores": 97,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 69,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 19.32,
       "change_pct": 0.9,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "butter",
@@ -171,29 +171,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 299,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 96,
-          "as_of": "2026-12-25"
+          "n_stores": 97,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 10.12,
       "change_pct": -0.5,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "sweet_cream",
@@ -210,29 +210,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 318,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 96,
-          "as_of": "2026-12-25"
+          "n_stores": 97,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 46,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 145,
-          "as_of": "2026-12-25"
+          "n_stores": 137,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 8.03,
       "change_pct": 0.9,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "sour_cream",
@@ -249,29 +249,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 315,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 96,
-          "as_of": "2026-12-25"
+          "n_stores": 97,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 3.18,
       "change_pct": 5.4,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "eggs_12",
@@ -288,29 +288,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 318,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 90,
-          "as_of": "2026-12-25"
+          "n_stores": 91,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 38,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 14.53,
       "change_pct": 2.9,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "yogurt",
@@ -327,29 +327,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 318,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 96,
-          "as_of": "2026-12-25"
+          "n_stores": 97,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
-          "n_stores": 46,
-          "as_of": "2026-12-25"
+          "n_stores": 47,
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 4.36,
       "change_pct": 4.3,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "bread",
@@ -366,29 +366,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 132,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 37,
-          "as_of": "2026-12-25"
+          "n_stores": 36,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 35,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 52,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 113,
-          "as_of": "2026-12-25"
+          "n_stores": 107,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 8.17,
       "change_pct": 1.9,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "rice",
@@ -404,30 +404,30 @@
       },
       "chain_meta": {
         "shufersal": {
-          "n_stores": 320,
-          "as_of": "2026-12-25"
+          "n_stores": 319,
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 96,
-          "as_of": "2026-12-25"
+          "n_stores": 97,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 11.51,
       "change_pct": -5.5,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "spaghetti",
@@ -444,29 +444,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 319,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 96,
-          "as_of": "2026-12-25"
+          "n_stores": 97,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 6.18,
       "change_pct": 0.5,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "couscous",
@@ -483,29 +483,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 318,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 96,
-          "as_of": "2026-12-25"
+          "n_stores": 97,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 6.91,
       "change_pct": 4.1,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "tomato",
@@ -522,29 +522,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 318,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 95,
-          "as_of": "2026-12-25"
+          "n_stores": 96,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 69,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 9.96,
       "change_pct": 31.2,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "cucumber",
@@ -561,29 +561,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 320,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 95,
-          "as_of": "2026-12-25"
+          "n_stores": 96,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 69,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 10.99,
       "change_pct": 63.0,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "onion",
@@ -600,29 +600,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 320,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 95,
-          "as_of": "2026-12-25"
+          "n_stores": 96,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 69,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 6.59,
       "change_pct": 42.5,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "potato",
@@ -639,29 +639,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 275,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
           "n_stores": 9,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 69,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 6.32,
       "change_pct": -4.0,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "carrot",
@@ -670,7 +670,7 @@
       "base_price": 3.89,
       "chains": {
         "shufersal": 5.9,
-        "rami_levy": 4.5,
+        "rami_levy": 4.45,
         "yohananof": 4.9,
         "victory": 6.9,
         "yayno_bitan_and_carrefour": 5.9
@@ -678,29 +678,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 274,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 95,
-          "as_of": "2026-12-25"
+          "n_stores": 96,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 69,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
-      "avg_price": 5.43,
+      "avg_price": 5.42,
       "change_pct": 27.2,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "apple",
@@ -717,29 +717,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 274,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 95,
-          "as_of": "2026-12-25"
+          "n_stores": 96,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 69,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 12.64,
       "change_pct": -2.8,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "frozen_peas",
@@ -755,30 +755,30 @@
       },
       "chain_meta": {
         "shufersal": {
-          "n_stores": 239,
-          "as_of": "2026-12-25"
+          "n_stores": 240,
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 88,
-          "as_of": "2026-12-25"
+          "n_stores": 89,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 134,
-          "as_of": "2026-12-25"
+          "n_stores": 126,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 19.93,
       "change_pct": 3.8,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "chicken_breast",
@@ -795,29 +795,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 109,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 63,
-          "as_of": "2026-12-25"
+          "n_stores": 65,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 43,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
-          "n_stores": 17,
-          "as_of": "2026-12-25"
+          "n_stores": 18,
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 101,
-          "as_of": "2026-12-25"
+          "n_stores": 94,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 42.81,
       "change_pct": -1.5,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "schnitzel",
@@ -834,29 +834,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 268,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 93,
-          "as_of": "2026-12-25"
+          "n_stores": 94,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 142,
-          "as_of": "2026-12-25"
+          "n_stores": 134,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 32.35,
       "change_pct": -2.7,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "hot_dogs",
@@ -873,29 +873,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 268,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
           "n_stores": 83,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 43,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 132,
-          "as_of": "2026-12-25"
+          "n_stores": 124,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 17.85,
       "change_pct": 1.2,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "sugar",
@@ -912,29 +912,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 274,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
           "n_stores": 32,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 5.32,
       "change_pct": -3.0,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "salt",
@@ -951,29 +951,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 121,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
           "n_stores": 24,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 1.98,
       "change_pct": 4.2,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "tahini",
@@ -990,29 +990,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 5,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 96,
-          "as_of": "2026-12-25"
+          "n_stores": 97,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 15.9,
       "change_pct": -5.8,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "hummus",
@@ -1029,29 +1029,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 292,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 93,
-          "as_of": "2026-12-25"
+          "n_stores": 94,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 46,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 63,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 145,
-          "as_of": "2026-12-25"
+          "n_stores": 137,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 11.56,
       "change_pct": -0.8,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "chocolate_spread",
@@ -1068,29 +1068,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 284,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 66,
-          "as_of": "2026-12-25"
+          "n_stores": 68,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 46,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 67,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 129,
-          "as_of": "2026-12-25"
+          "n_stores": 121,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 28.47,
       "change_pct": -0.8,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "coca_cola",
@@ -1107,29 +1107,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 321,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 92,
-          "as_of": "2026-12-25"
+          "n_stores": 93,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 68,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 46.89,
       "change_pct": 1.7,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "water",
@@ -1146,29 +1146,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 320,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 95,
-          "as_of": "2026-12-25"
+          "n_stores": 96,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 69,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 145,
-          "as_of": "2026-12-25"
+          "n_stores": 137,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 16.76,
       "change_pct": -0.8,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "coffee_tasters",
@@ -1185,29 +1185,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 412,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 96,
-          "as_of": "2026-12-25"
+          "n_stores": 97,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 36.86,
       "change_pct": -0.7,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "coffee_turkish",
@@ -1224,29 +1224,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 275,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
           "n_stores": 10,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 19.43,
       "change_pct": -5.2,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "tea",
@@ -1262,25 +1262,25 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 305,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
           "n_stores": 89,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 129,
-          "as_of": "2026-12-25"
+          "n_stores": 123,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 8.03,
       "change_pct": 7.9,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "bamba",
@@ -1297,29 +1297,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 412,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 72,
-          "as_of": "2026-12-25"
+          "n_stores": 73,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 4.7,
       "change_pct": 4.0,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "bisli",
@@ -1336,29 +1336,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 409,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 70,
-          "as_of": "2026-12-25"
+          "n_stores": 71,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 4.66,
       "change_pct": -0.2,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "para_chocolate",
@@ -1375,29 +1375,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 54,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 96,
-          "as_of": "2026-12-25"
+          "n_stores": 97,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 139,
-          "as_of": "2026-12-25"
+          "n_stores": 131,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 9.09,
       "change_pct": 4.8,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     },
     {
       "id": "cookies",
@@ -1414,29 +1414,29 @@
       "chain_meta": {
         "shufersal": {
           "n_stores": 383,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "rami_levy": {
-          "n_stores": 96,
-          "as_of": "2026-12-25"
+          "n_stores": 97,
+          "as_of": "2026-12-26"
         },
         "yohananof": {
           "n_stores": 47,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "victory": {
           "n_stores": 70,
-          "as_of": "2026-12-25"
+          "as_of": "2026-12-26"
         },
         "yayno_bitan_and_carrefour": {
-          "n_stores": 146,
-          "as_of": "2026-12-25"
+          "n_stores": 138,
+          "as_of": "2026-12-26"
         }
       },
       "avg_price": 11.3,
       "change_pct": -7.7,
       "change_basis": "index_series",
-      "change_as_of": "2026-12-25"
+      "change_as_of": "2026-12-26"
     }
   ],
   "display_chains": [
