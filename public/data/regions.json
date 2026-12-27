@@ -109,7 +109,7 @@
       "center": 12.13,
       "bnei_brak": 9.99,
       "north": 11.36,
-      "south": 11.05,
+      "south": 11.06,
       "jerusalem": 10.59
     },
     "onion": {
@@ -127,7 +127,7 @@
       "jerusalem": 6.02
     },
     "carrot": {
-      "center": 5.95,
+      "center": 5.96,
       "bnei_brak": 4.53,
       "north": 5.31,
       "south": 5.09,
@@ -141,7 +141,7 @@
       "jerusalem": 12.04
     },
     "frozen_peas": {
-      "center": 20.99,
+      "center": 21.0,
       "bnei_brak": 18.9,
       "north": 20.04,
       "south": 19.56,
@@ -151,7 +151,7 @@
       "center": 41.88,
       "bnei_brak": 41.4,
       "north": 41.41,
-      "south": 40.02,
+      "south": 39.9,
       "jerusalem": 40.55
     },
     "schnitzel": {
@@ -232,7 +232,7 @@
       "jerusalem": 19.66
     },
     "tea": {
-      "center": 8.59,
+      "center": 8.6,
       "bnei_brak": 7.78,
       "north": 8.21,
       "south": 7.87,
