@@ -239,7 +239,7 @@
       "name": "חזה עוף טרי לקג",
       "change_pct": -1.6,
       "base": 43.03,
-      "current": 43.15,
+      "current": 41.77,
       "basis": "index_series"
     },
     {
@@ -364,15 +364,6 @@
       "expensive_price": 22.9
     },
     {
-      "id": "chicken_breast",
-      "name": "חזה עוף טרי לקג",
-      "gap_pct": 51.6,
-      "cheapest_chain": "yohananof",
-      "cheapest_price": 34.9,
-      "expensive_chain": "tiv_taam",
-      "expensive_price": 52.9
-    },
-    {
       "id": "bamba",
       "name": "במבה 80 גרם",
       "gap_pct": 51.3,
@@ -398,6 +389,15 @@
       "cheapest_price": 6.9,
       "expensive_chain": "tiv_taam",
       "expensive_price": 9.9
+    },
+    {
+      "id": "chicken_breast",
+      "name": "חזה עוף טרי לקג",
+      "gap_pct": 43.0,
+      "cheapest_chain": "yohananof",
+      "cheapest_price": 34.9,
+      "expensive_chain": "victory",
+      "expensive_price": 49.9
     },
     {
       "id": "bisli",
