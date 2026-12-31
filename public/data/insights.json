@@ -3,9 +3,9 @@
     {
       "id": "cucumber",
       "name": "מלפפון לקג",
-      "change_pct": 55.3,
+      "change_pct": 51.8,
       "base": 6.06,
-      "current": 10.47,
+      "current": 10.19,
       "basis": "index_series"
     },
     {
@@ -19,7 +19,7 @@
     {
       "id": "tomato",
       "name": "עגבניה לקג",
-      "change_pct": 29.1,
+      "change_pct": 30.2,
       "base": 6.6,
       "current": 9.9,
       "basis": "index_series"
@@ -153,19 +153,19 @@
       "basis": "index_series"
     },
     {
-      "id": "gevina_levana_5",
-      "name": "גבינה לבנה 5% 250 גרם",
-      "change_pct": 0.5,
-      "base": 5.82,
-      "current": 5.85,
-      "basis": "index_series"
-    },
-    {
       "id": "spaghetti",
       "name": "ספגטי אסם 500 גרם",
       "change_pct": 0.4,
       "base": 7.59,
       "current": 6.29,
+      "basis": "index_series"
+    },
+    {
+      "id": "gevina_levana_5",
+      "name": "גבינה לבנה 5% 250 גרם",
+      "change_pct": 0.3,
+      "base": 5.82,
+      "current": 5.85,
       "basis": "index_series"
     }
   ],
@@ -229,7 +229,7 @@
     {
       "id": "apple",
       "name": "תפוח עץ לקג",
-      "change_pct": -2.2,
+      "change_pct": -2.3,
       "base": 12.59,
       "current": 12.9,
       "basis": "index_series"
@@ -245,7 +245,7 @@
     {
       "id": "chicken_breast",
       "name": "חזה עוף טרי לקג",
-      "change_pct": -1.5,
+      "change_pct": -1.2,
       "base": 43.03,
       "current": 41.77,
       "basis": "index_series"
