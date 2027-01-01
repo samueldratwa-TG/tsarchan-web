@@ -3,7 +3,7 @@
     {
       "id": "cucumber",
       "name": "מלפפון לקג",
-      "change_pct": 51.8,
+      "change_pct": 51.7,
       "base": 6.06,
       "current": 10.19,
       "basis": "index_series"
@@ -11,7 +11,7 @@
     {
       "id": "onion",
       "name": "בצל יבש לקג",
-      "change_pct": 41.6,
+      "change_pct": 43.0,
       "base": 4.4,
       "current": 6.65,
       "basis": "index_series"
@@ -19,7 +19,7 @@
     {
       "id": "tomato",
       "name": "עגבניה לקג",
-      "change_pct": 30.2,
+      "change_pct": 32.3,
       "base": 6.6,
       "current": 9.9,
       "basis": "index_series"
@@ -27,7 +27,7 @@
     {
       "id": "carrot",
       "name": "גזר ארוז",
-      "change_pct": 28.0,
+      "change_pct": 29.3,
       "base": 3.89,
       "current": 5.53,
       "basis": "index_series"
@@ -205,7 +205,7 @@
     {
       "id": "potato",
       "name": "תפוח אדמה לבן",
-      "change_pct": -3.9,
+      "change_pct": -3.7,
       "base": 6.42,
       "current": 6.41,
       "basis": "index_series"
@@ -229,7 +229,7 @@
     {
       "id": "apple",
       "name": "תפוח עץ לקג",
-      "change_pct": -2.3,
+      "change_pct": -1.9,
       "base": 12.59,
       "current": 12.9,
       "basis": "index_series"
