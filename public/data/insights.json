@@ -5,7 +5,7 @@
       "name": "מלפפון לקג",
       "change_pct": 51.7,
       "base": 6.06,
-      "current": 10.19,
+      "current": 10.11,
       "basis": "index_series"
     },
     {
@@ -213,7 +213,7 @@
     {
       "id": "sugar",
       "name": "סוכר 1 קג",
-      "change_pct": -3.0,
+      "change_pct": -2.8,
       "base": 5.08,
       "current": 5.34,
       "basis": "index_series"
@@ -221,7 +221,7 @@
     {
       "id": "schnitzel",
       "name": "שניצל תירס טבעול 750 גרם",
-      "change_pct": -2.7,
+      "change_pct": -2.6,
       "base": 32.63,
       "current": 32.47,
       "basis": "index_series"
@@ -235,19 +235,19 @@
       "basis": "index_series"
     },
     {
+      "id": "chicken_breast",
+      "name": "חזה עוף טרי לקג",
+      "change_pct": -1.6,
+      "base": 43.03,
+      "current": 41.77,
+      "basis": "index_series"
+    },
+    {
       "id": "cottage_5",
       "name": "קוטג' תנובה 5% 250 גרם",
       "change_pct": -1.5,
       "base": 6.14,
       "current": 6.09,
-      "basis": "index_series"
-    },
-    {
-      "id": "chicken_breast",
-      "name": "חזה עוף טרי לקג",
-      "change_pct": -1.2,
-      "base": 43.03,
-      "current": 41.77,
       "basis": "index_series"
     },
     {
